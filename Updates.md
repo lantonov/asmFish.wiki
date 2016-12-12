@@ -1,4 +1,4 @@
-* 2016-12-11 Simplify unstoppable condition
+ * 2016-12-11 Simplify unstoppable condition
     * Remove rank dependence
 
  * 2016-12-10 Fix contempt scale
