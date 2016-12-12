@@ -1,3 +1,6 @@
+ * 2016-12-11 Simplify pruning
+    * Don't take into account alpha and beta limits
+
  * 2016-12-11 Simplify unstoppable condition
     * Remove rank dependence
 
