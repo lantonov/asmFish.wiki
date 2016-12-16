@@ -17,3 +17,7 @@
    PEDANTIC equ 1 compile option. The changes can be viewed at
    https://github.com/lantonov/asmFish/search?q=PEDANTIC
 
+**Q:** Where can I find the executable files of the old versions ?
+
+**A:** All older versions of asmFish/pedantFish are in the branch https://github.com/lantonov/asmFish/tree/executables
+
