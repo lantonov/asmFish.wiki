@@ -1,7 +1,7 @@
-* 2016-12-15 Fix own book loading
+ * 2016-12-15 Fix own book loading
     * Own book didn't load under Fritz and Arena. Patch changes BookPath to BookFile and some USE_BOOK flags 
 
-* 2016-12-12 Simplify pruning
+ * 2016-12-12 Simplify pruning
     * Don't take into account alpha and beta limits
 
  * 2016-12-11 Simplify unstoppable condition
