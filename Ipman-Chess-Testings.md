@@ -59,3 +59,34 @@ And that shows directly with this version asmFish 2016-12-07 ,that a assembler e
 After first 200games it takes clear the lead..have seen this before during my Pre-testings with +20Elo above Stockfish 8!
 In mean time i get a new Komodo 1766.00 ,but it shows from first games it's much weaker then K1754.00 ,i have propose them
 to go back to K1754!
+
+**18-12-2016**											
+											
+Made a bench run with new Andscacs 0.89b & Andscacs 0.89zb (Numa+syzygy)
+											
+Also with last new asmFish 2016-12-17 (yes asmFish/pedantFish is back alive see Github from Lyudmil Antonov for updates/downloads: https://github.com/lantonov/asmFish
+			
+And last Stockfish dev. 171216 BMI2											
+											
+    Andscacs 0.89b										HT On	HT ON
+    Cores	22	32	36	44	54	64	72	88	Cores	44	88
+    %Faster		39,60	13,72	20,36	4,99	6,42	2,63	8,25	%Faster		24,13
+    Nodes/sec.	17198470	24008782	27303617	32861679	34501170	36715096	37680555	    40790850	Nodes/sec.	32861679	40790850
+											
+    Andscacs 0.89zb										HT On	HT ON
+    Cores	22	32	36	44	54	64	72	88	Cores	44	88
+    %Faster		40,71	12,66	21,92	5,87	4,04	3,05	6,81	%Faster		21,25
+    Nodes/sec.	17036822	23973310	27008628	32929529	34863404	36272907	37380501	    39926438	Nodes/sec.	32929529	39926438
+											
+    asmFish 2016-12-17 bmi2										HT On	HT ON
+    Cores	22	32	36	44	54	64	72	88	Cores	44	88
+    %Faster		41,66	12,16	21,78	5,92	7,08	4,17	9,72	%Faster		29,64
+    Nodes/sec.	28438635	40287230	45185970	55027890	58286259	62414959	65018517	  71337861	Nodes/sec.	55027890	71337861
+											
+    Stockfish 171216 BMI2 Numa										HT On	HT ON
+    Cores	22	32	36	44	54	64	72	88	Cores	44	88
+    %Faster		43,26	12,56	20,92	6,30	5,19	4,10	8,49	%Faster		26,29
+    Nodes/sec.	22601604	32378729	36444078	44068640	46845195	49275905	51297994	55653171	Nodes/sec.	44068640	55653171
+											
+It's the first time i see Andscacs working with Numa..has used 88threads @100% ,there are still some scaling problems..but that can be improved later on!											
+When you see asmFish busy,it's really a beast engine..check the difference with Stockfish..just great!											
