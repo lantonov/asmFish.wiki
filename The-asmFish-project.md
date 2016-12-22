@@ -1,5 +1,4 @@
 ![asmFish](https://4.bp.blogspot.com/-oI7X4QF7G_M/V7l2QS2zMKI/AAAAAAAAPAI/eJoSxYATweAyUvRr47zpP6PC-F0OY7ItQCLcB/s320/asmfish.jpg)
-# The asmFish project
 Welcome to the project of converting stockfish into x86-64!
 The newest executables can be found in the master branch while executables from older versions are in branch "executables".
 The source files can be found in the asmFish folder on the master branch.
@@ -19,6 +18,7 @@ If you observe a crash/misbehaviour in asmFish, please raise an issue here and g
   * name of the executable that crashed/misbehaved
   * exception code and exception offset in the case of a crash
   * a log of the commands that were sent to asmFish by your gui before the crash
+
 Simply stating that asmFish crashed in your gui is useless information by itself.
 asmFish is known to have problems in the fritz15 gui, while it plays much better in the
 fritz11 gui. Any help with this issue would be appreciated.
