@@ -1,6 +1,7 @@
 ![asmFish](https://4.bp.blogspot.com/-oI7X4QF7G_M/V7l2QS2zMKI/AAAAAAAAPAI/eJoSxYATweAyUvRr47zpP6PC-F0OY7ItQCLcB/s320/asmfish.jpg)
 
-   Welcome to the project of translating Stockfish in assembly language!
+Welcome to the project of translating Stockfish in assembly language!
+
 The newest executables can be found in the master branch while executables from older versions are in branch "executables".
 The source files can be found in the asmFish folder on the master branch.
 * run fasm on asmFishW_base[_popcnt,_bmi2].asm to produce executables for windows
