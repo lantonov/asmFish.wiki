@@ -2,6 +2,10 @@
 
 Welcome to the project of translating Stockfish in assembly language!
 
+Besides the three cpu capabilities (base, bmi2, popcnt), this project comes in two flavours
+  * asmFish: trim off the cruft in official stockfish and make a lean and mean chess engine
+  * pedantFish: match bench signature of official stockfish to catch search/eval bugs more easily.
+
 The newest executables can be found in the master branch while executables from older versions are in branch "executables".
 The source files can be found in the asmFish folder on the master branch.
 * run fasm on asmFishW_base[_popcnt,_bmi2].asm to produce executables for windows
@@ -12,10 +16,6 @@ Run make.bat to automatically assemble the windows/linux sources for the three c
   * popcnt: generate popcnt instruction
   * bmi2: use instructions introduced in haswell
 
-Besides the three cpu capabilities, this project now comes in two flavours
-  * asmFish: trim off the cruft in official stockfish and make a lean and mean chess engine
-  * pedantFish: match bench signature of official stockfish to catch search/eval bugs more easily.
-  
 If you observe a crash/misbehaviour in asmFish, please raise an issue here and give me the following information:
   * name of the executable that crashed/misbehaved
   * exception code and exception offset in the case of a crash
