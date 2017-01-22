@@ -1,3 +1,4 @@
+ * 2017-01-22 fix bug where large page alloc must not fail 
  * 2017-01-22 Simplification of lazy threshold
     * SF 2017-01-21, bench 6406285
  * 2017-01-22 Outpost array simplification
