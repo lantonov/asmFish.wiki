@@ -3,7 +3,7 @@ Next testrun: Stockfish 161212. Result not before Monday.
 
 ![](http://spcc.beepworld.de/files/stockfishaktuell.jpg)
 
-Latest update: 2016/12/14: asmFish 161207
+This graph tends to self-update!
  
      Program                    Elo    +    -   Games   Score   Av.Op.  Draws
      1 BrainFish 161009 numa    : 3466    8    8  7000    85.0 %   3150   24.7 %
