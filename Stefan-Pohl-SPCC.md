@@ -5,24 +5,32 @@ Next testrun: Stockfish 161212. Result not before Monday.
 
 This graph tends to self-update!
  
+
      Program                    Elo    +    -   Games   Score   Av.Op.  Draws
-     1 BrainFish 161009 numa    : 3466    8    8  7000    85.0 %   3150   24.7 %
-     2 BrainFish 161128 x64     : 3464    7    7  7000    81.3 %   3188   30.5 %
-     3 asmFish 161207 x64       : 3427    7    7  7000    78.1 %   3188   33.6 % (new)
-     4 asmFish 161004 x64       : 3420    7    7  7000    81.5 %   3150   29.2 %
-     5 Stockfish 161120 x64     : 3395    7    7  7000    75.1 %   3188   35.7 %
-     6 Stockfish 161127 x64     : 3393    7    7  7000    74.9 %   3188   36.2 %
-     7 Stockfish 8 161101       : 3390    6    6  9000    75.8 %   3178   35.3 %
-     8 Houdini 5 x64            : 3368    5    5 11000    61.2 %   3274   42.7 %
-     9 Komodo 10.1 x64          : 3321    6    6  8000    65.0 %   3202   33.3 %
-    10 Komodo 10.2 x64          : 3317    4    4 13000    57.3 %   3258   37.9 %
-    11 Houdini 4 x64            : 3194    5    5 11000    44.7 %   3240   34.7 %
-    12 Shredder 13 x64          : 3184    5    5 12000    37.8 %   3283   37.0 %
-    13 Gull 3 x64               : 3125    4    4 16000    29.6 %   3297   34.7 %
-    14 Fire 4 x64               : 3115    4    4 16000    28.5 %   3298   35.1 %
-    15 Critter 1.6a x64         : 3111    4    4 16000    28.0 %   3298   32.3 %
-    16 Equinox 3.3 x64          : 3094    4    4 16000    26.2 %   3299   32.6 %
-    17 Mars 3.41 x64            : 3091    5    5 10000    30.7 %   3255   34.5 %
+    1 BrainFish 161009 numa    : 3467    8    8  7000    85.0 %   3151   24.7 %
+    2 BrainFish 161128 x64     : 3464    8    8  7000    81.3 %   3188   30.5 %
+    3 asmFish 161207 x64       : 3427    7    7  7000    78.1 %   3188   33.6 %
+    4 asmFish 161217 x64       : 3426    7    7  7000    78.0 %   3188   32.9 %
+    5 asmFish 170109 x64       : 3426    7    7  7000    76.8 %   3201   33.9 %
+    6 asmFish 161004 x64       : 3421    8    8  7000    81.5 %   3151   29.2 %
+    7 Stockfish 161212 x64     : 3408    7    7  7000    76.4 %   3188   35.8 %
+    8 Stockfish 170105 x64     : 3404    7    7  7000    74.7 %   3201   36.0 %
+    9 Stockfish 170113 x64     : 3403    7    7  7000    74.6 %   3201   35.7 % (new)
+    10 Stockfish 161120 x64     : 3395    7    7  7000    75.1 %   3188   35.7 %
+    11 Stockfish 161127 x64     : 3394    7    7  7000    74.9 %   3188   36.2 %
+    12 Stockfish 8 161101       : 3390    5    5 11000    74.3 %   3191   36.1 %
+    13 Houdini 5 x64            : 3368    4    4 18000    56.8 %   3310   45.6 %
+    14 Komodo 10.3 x64          : 3339    5    5 11000    60.5 %   3253   37.9 %
+    15 Komodo 10.1 x64          : 3322    6    6  8000    65.0 %   3203   33.3 %
+    16 Komodo 10.2 x64          : 3315    4    4 15000    54.2 %   3279   38.8 %
+    17 Houdini 4 x64            : 3194    5    5 11000    44.7 %   3240   34.7 %
+    18 Shredder 13 x64          : 3184    4    4 19000    33.8 %   3314   35.9 %
+    19 Fizbo 1.9 x64            : 3164    5    5 10000    34.8 %   3287   30.1 %
+    20 Gull 3 x64               : 3127    4    4 23000    27.2 %   3318   33.2 %
+    21 Fire 4 x64               : 3116    4    4 23000    26.0 %   3319   33.1 %
+    22 Critter 1.6a x64         : 3112    4    4 23000    25.6 %   3319   30.5 %
+    23 Equinox 3.3 x64          : 3094    4    4 19000    24.5 %   3314   31.7 %
+    24 Mars 3.41 x64            : 3092    6    6 10000    30.7 %   3256   34.5 %
 
 The Elo-ratings of older Stockfish dev-versions in the Ordo-calculation can be a little different to the Elo-"dots" in the diagram, because the results/games of new Stockfish dev-versions - when getting part of the Ordo-calculation - can change the Elo-ratings of the opponent engines and that can change the Elo-ratings of older Stockfish dev-versions (in the Ordo-calculation / ratinglist, but not in the diagram, where all Elo-"dots" are the rating of one Stockfish dev-version at the moment, when the testrun of that Stockfish dev-version was finished).
 
