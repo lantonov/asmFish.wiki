@@ -1,6 +1,5 @@
-**Latest Website-News (2017/01/22):** Testrun Stockfish 170113 finished. No progress, again. Next testrun: asmFish 170122. Result not before Saturday.
-Long thinking-time tournament updated. 868 games played after restart. 
-Stay tuned.
+**Latest Website-News (2017/01/22):** Testrun Stockfish 170113 finished. No progress, again. Next testrun: asmFish 170122. Result not before Saturday. Long thinking-time tournament updated. 868 games played after restart. Stay tuned.
+
 **2016/12/14:** Testrun of asmFish 161207 finished. The asmFish-project is no longer done by Mohammed Li. But the new version runs incredible fast (+20% faster in singlecore-mode compared to Stockfish (ultimaiq-compiles) (Mohammed Li's versions were "only" +13% faster on my machines) and stable. New asmFish played 7000 games - no crashes, no timelosses - perfect!
 Next testrun: Stockfish 161212. Result not before Monday.
 
