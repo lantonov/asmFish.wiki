@@ -6,6 +6,7 @@ This graph tends to self-update!
 
 **2016/12/14:** Testrun of asmFish 161207 finished. The asmFish-project is no longer done by Mohammed Li. But the new version runs incredible fast (+20% faster in singlecore-mode compared to Stockfish (ultimaiq-compiles) (Mohammed Li's versions were "only" +13% faster on my machines) and stable. New asmFish played 7000 games - no crashes, no timelosses - perfect!
 Next testrun: Stockfish 161212. Result not before Monday.
+
      Program                    Elo    +    -   Games   Score   Av.Op.  Draws
     1 BrainFish 161009 numa    : 3467    8    8  7000    85.0 %   3151   24.7 %
     2 BrainFish 161128 x64     : 3464    8    8  7000    81.3 %   3188   30.5 %
