@@ -1,3 +1,4 @@
+ * 2017-01-25 further clean eval to prep for pawn patch; 0.4% faster
  * 2017-01-22 fix bug where large page alloc must not fail 
  * 2017-01-22 Simplification of lazy threshold
     * SF 2017-01-21, bench 6406285
