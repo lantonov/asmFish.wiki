@@ -1,3 +1,8 @@
+ * 2017-01-29 penalty for a quiet ttMove that fails low
+    * SF 2017-01-28, bench 6101931
+ * 2017-01-29 candidate passed pawns 
+    * SF 2017-01-28, bench 5325829
+ * 2017-01-28 make profiling easier to use
  * 2017-01-28 clean up debug features	
  * 2017-01-26 clean up stats to prep for stat penalty patch; 0.1% faster
  * 2017-01-25 further clean eval to prep for pawn patch; 0.4% faster
