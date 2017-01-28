@@ -1,4 +1,4 @@
- 	
+ * 2017-01-28 clean up debug features	
  * 2017-01-26 clean up stats to prep for stat penalty patch; 0.1% faster
  * 2017-01-25 further clean eval to prep for pawn patch; 0.4% faster
  * 2017-01-22 fix bug where large page alloc must not fail 
