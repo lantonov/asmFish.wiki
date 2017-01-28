@@ -3,6 +3,7 @@
  * 2017-01-29 candidate passed pawns 
     * SF 2017-01-28, bench 5325829
  * 2017-01-28 make profiling easier to use
+    * will create six symbols foo, bar, ooh, ahh, oops, yup that can be viewed with 'profile' cmd then print the data on conditions
  * 2017-01-28 clean up debug features	
  * 2017-01-26 clean up stats to prep for stat penalty patch; 0.1% faster
  * 2017-01-25 further clean eval to prep for pawn patch; 0.4% faster
