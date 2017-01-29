@@ -1,3 +1,5 @@
+ * 2017-01-29 Simplify TT penalty stat (#980)
+    * SF 2017-01-29, bench 5941174   
  * 2017-01-29 penalty for a quiet ttMove that fails low
     * SF 2017-01-28, bench 6101931
  * 2017-01-29 candidate passed pawns 
