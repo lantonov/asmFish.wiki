@@ -6,6 +6,17 @@ This graph tends to self-update!
  
 Long thinking-time tournament updated. 1034 games played (running more than one month, now). asmFish dominates this tournament of the "Big 3". +73 Elo to Houdini 5 and +84 Elo to Komodo 10.3. Outstanding performance of asmFish !!!
 
+Playing conditions:
+ 
+Hardware: i7-6700HQ (2.6 GHz) Notebook (Quadcore), Windows 10 64bit, 12GB RAM
+Fritzmark: 4 cores / 7 threads: 18.4 / 8825 (CPU-speed reduced to 99% (to switch off the Intel Turbo Boost))
+Hash: 4 GB per engine
+GUI: Fritz 13 GUI (no draw, no resign)
+Tablebases: None for the engines, 3-5 Nalimov for GUI
+Openings: My new 10 moves SALC V2.0 opening-book. Download it at the Downloads & Links section.
+Ponder, Large Memory Pages: Off
+Thinking time: 20'+5'' per game/engine (average game-duration: 52', so around 30 games per day are played). Average thinking time in the middlegame is around 40'' per move. asmFish calculates around 7.2 meganodes per second in early midgame (all engines running with 7 hyperthreading-threads, when thinking), Houdini 5 calculates around 7.5 meganodes per second in early midgame. So the played games are high-quality-chess.
+ 
 Round Robin (asmFish 161217, Komodo 10.3, Houdini 5)
  
 (Ordo-calculation fixed to Houdini 5 = 3350 Elo)
