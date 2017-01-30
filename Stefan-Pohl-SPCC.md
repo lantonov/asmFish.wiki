@@ -1,8 +1,21 @@
 ![](http://spcc.beepworld.de/files/stockfishaktuell.jpg)
 
 This graph tends to self-update!
+
+**Latest Website-News (2017/01/29):** Testrun of asmFish 170122 finished. No progress. Testrun of Stockfish 170129 started (2 new functional patches ("Candidate passed pawns" and "Penalty for a quiet ttMove that fails low" (which scored very well in the Framework)) and 2 simplification patches. Result not before Saturday. The patches are applied in asmFish, too (very fast work!!!). So, the next testrun of asmFish will follow immediately, when the Stockfish-testrun is finished.
  
-**Latest Website-News (2017/01/22):** Testrun Stockfish 170113 finished. No progress, again. Next testrun: asmFish 170122. Result not before Saturday. Long thinking-time tournament updated. 868 games played after restart. Stay tuned.
+Long thinking-time tournament updated. 1034 games played (running more than one month, now). asmFish dominates this tournament of the "Big 3". +73 Elo to Houdini 5 and +84 Elo to Komodo 10.3. Outstanding performance of asmFish !!!
+
+Round Robin (asmFish 161217, Komodo 10.3, Houdini 5)
+ 
+(Ordo-calculation fixed to Houdini 5 = 3350 Elo)
+
+      Program                       Elo    +    -   Games   Score   Av.Op.  Draws
+    1 asmFishW_2016-12-17_bmi2    : 3423   12   12   690    60.9 %   3345   57.2 %
+    2 Houdini 5 Pro x64-pext      : 3350   12   12   689    45.6 %   3381   61.1 %
+    3 Komodo 10.3 64-bit          : 3339   12   12   689    43.4 %   3386   56.6 %
+ 
+**2017/01/22:** Testrun Stockfish 170113 finished. No progress, again. Next testrun: asmFish 170122. Result not before Saturday. Long thinking-time tournament updated. 868 games played after restart. Stay tuned.
 
 **2016/12/14:** Testrun of asmFish 161207 finished. The asmFish-project is no longer done by Mohammed Li. But the new version runs incredible fast (+20% faster in singlecore-mode compared to Stockfish (ultimaiq-compiles) (Mohammed Li's versions were "only" +13% faster on my machines) and stable. New asmFish played 7000 games - no crashes, no timelosses - perfect!
 Next testrun: Stockfish 161212. Result not before Monday.
