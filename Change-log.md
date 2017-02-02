@@ -1,3 +1,6 @@
+ * 2017-02-02 Simplify away QueenContactChecks
+    * SF 2017-01-31, bench 5885815	
+ * 2017-02-02 avoid infinite loop when gui dies; buffer input from stdin
  * 2017-01-29 Simplify TT penalty stat (#980)
     * SF 2017-01-29, bench 5941174   
  * 2017-01-29 penalty for a quiet ttMove that fails low
