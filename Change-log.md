@@ -1,3 +1,5 @@
+ * 2017-02-06 Simplify Queen Mobility
+    * SF 2017-02-06, bench 6459194
  * 2017-02-02 Simplify away QueenContactChecks
     * SF 2017-01-31, bench 5885815	
  * 2017-02-02 avoid infinite loop when gui dies; buffer input from stdin
