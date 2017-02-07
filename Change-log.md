@@ -1,3 +1,5 @@
+ * 2017-02-07 Simplify scale factor computation
+    * SF 2017-02-06, bench 6459194
  * 2017-02-06 Simplify Queen Mobility
     * SF 2017-02-06, bench 6459194
  * 2017-02-02 Simplify away QueenContactChecks
