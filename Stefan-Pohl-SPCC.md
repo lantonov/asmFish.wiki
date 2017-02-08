@@ -1,8 +1,10 @@
 ![](http://spcc.beepworld.de/files/stockfishaktuell.jpg)
 
-This graph tends to self-update!
+*This graph tends to self-update!*
 
-**Latest Website-News (2017/01/29):** Testrun of asmFish 170122 finished. No progress. Testrun of Stockfish 170129 started (2 new functional patches ("Candidate passed pawns" and "Penalty for a quiet ttMove that fails low" (which scored very well in the Framework)) and 2 simplification patches. Result not before Saturday. The patches are applied in asmFish, too (very fast work!!!). So, the next testrun of asmFish will follow immediately, when the Stockfish-testrun is finished.
+**Latest Website-News (2017/02/04):** Testrun of Stockfish 170129 finished. No progress, again. Disappointing. The 2 new functional patches had no measureable Elo-effect against the 7 strong non-Stockfish opponent engines. Next testrun: asmFish 170202. Result not before Friday.
+
+**2017/01/29:** Testrun of asmFish 170122 finished. No progress. Testrun of Stockfish 170129 started (2 new functional patches ("Candidate passed pawns" and "Penalty for a quiet ttMove that fails low" (which scored very well in the Framework)) and 2 simplification patches. Result not before Saturday. The patches are applied in asmFish, too (very fast work!!!). So, the next testrun of asmFish will follow immediately, when the Stockfish-testrun is finished.
  
 Long thinking-time tournament updated. 1034 games played (running more than one month, now). asmFish dominates this tournament of the "Big 3". +73 Elo to Houdini 5 and +84 Elo to Komodo 10.3. Outstanding performance of asmFish !!!
 
