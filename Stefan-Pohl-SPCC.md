@@ -2,7 +2,9 @@
 
 *This graph tends to self-update!*
 
-**Latest Website-News (2017/02/04):** Testrun of Stockfish 170129 finished. No progress, again. Disappointing. The 2 new functional patches had no measureable Elo-effect against the 7 strong non-Stockfish opponent engines. Next testrun: asmFish 170202. Result not before Friday.
+**Latest Website-News (2017/02/09):** Testrun of asmFish 170202 finished. No progress. Next testrun: Roc 0.2. Result not before Wednesday. If Roc 0.2 is running stable and if it is measureable stronger than Gull 3 (Roc is derivative of Gull 3), then Roc 0.2 will replace Gull 3 as an opponent for my Stockfish- and asmFish-testruns.
+
+**2017/02/04:** Testrun of Stockfish 170129 finished. No progress, again. Disappointing. The 2 new functional patches had no measureable Elo-effect against the 7 strong non-Stockfish opponent engines. Next testrun: asmFish 170202. Result not before Friday.
 
 **2017/01/29:** Testrun of asmFish 170122 finished. No progress. Testrun of Stockfish 170129 started (2 new functional patches ("Candidate passed pawns" and "Penalty for a quiet ttMove that fails low" (which scored very well in the Framework)) and 2 simplification patches. Result not before Saturday. The patches are applied in asmFish, too (very fast work!!!). So, the next testrun of asmFish will follow immediately, when the Stockfish-testrun is finished.
  
