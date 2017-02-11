@@ -1,3 +1,7 @@
+ * 2017-02-11 Retire small bonus in passed pawn evaluation
+    * SF 2017-02-11, bench 6072262
+ * 2017-02-11 A small tweak in doEasyMove()
+    * SF 2017-02-11, bench 6459194
  * 2017-02-07 Simplify scale factor computation
     * SF 2017-02-06, bench 6459194
  * 2017-02-06 Simplify Queen Mobility
