@@ -1,3 +1,5 @@
+ * 2017-02-14 fix faulty allocator
+ * 2017-02-14 fix bug where syzygy was not used to filter out bad root moves
  * 2017-02-11 Retire small bonus in passed pawn evaluation
     * SF 2017-02-11, bench 6072262
  * 2017-02-11 A small tweak in doEasyMove()
