@@ -147,37 +147,37 @@ The other 5-6 Ni can serve to input such features of the position as right to mo
 tthsqe12 commented 12 days ago
 The nnet at https://board.flatassembler.net/topic.php?t=6020 didn't seem to be general purpose, so made a more general frame work and tested the standard mnist dataset (60000 training, 10000 testing) on a nnet with one hidden layer of 32 nodes. It seems to be converging to the expected error rate, but 1.3GFLOPS is shameful performance for this cpu.
 
-asmFishW_2017-02-05_bmi2
-epoch: 0.00  error: 88.65%   1287.97 MFLOPS
-epoch: 0.13  error: 78.72%   1287.97 MFLOPS
-epoch: 0.26  error: 50.02%   1287.16 MFLOPS
-epoch: 0.40  error: 25.46%   1287.36 MFLOPS
-epoch: 0.53  error: 24.25%   1287.48 MFLOPS
-epoch: 0.66  error: 20.53%   1287.36 MFLOPS
-epoch: 0.80  error: 10.92%   1287.45 MFLOPS
-epoch: 0.93  error: 9.16%   1287.67 MFLOPS
-epoch: 1.06  error: 8.73%   1287.70 MFLOPS
-epoch: 1.20  error: 8.44%   1287.60 MFLOPS
-epoch: 1.33  error: 8.34%   1287.53 MFLOPS
-epoch: 1.46  error: 8.30%   1287.56 MFLOPS
-epoch: 1.60  error: 7.86%   1287.60 MFLOPS
-epoch: 1.73  error: 7.35%   1287.53 MFLOPS
-epoch: 1.86  error: 7.87%   1287.48 MFLOPS
-epoch: 2.00  error: 7.21%   1287.51 MFLOPS
-epoch: 2.13  error: 7.37%   1287.54 MFLOPS
-epoch: 2.26  error: 7.23%   1287.50 MFLOPS
-epoch: 2.40  error: 7.21%   1287.52 MFLOPS
-epoch: 2.53  error: 7.24%   1287.54 MFLOPS
-epoch: 2.66  error: 6.79%   1287.56 MFLOPS
-epoch: 2.80  error: 6.94%   1287.58 MFLOPS
-epoch: 2.93  error: 6.87%   1287.60 MFLOPS
-epoch: 3.06  error: 6.74%   1287.61 MFLOPS
-epoch: 3.20  error: 6.52%   1287.58 MFLOPS
-epoch: 3.33  error: 6.65%   1287.50 MFLOPS
-epoch: 3.46  error: 6.36%   1287.52 MFLOPS
-epoch: 3.60  error: 6.76%   1287.45 MFLOPS
-epoch: 3.73  error: 6.47%   1287.47 MFLOPS
-epoch: 3.86  error: 6.62%   1287.48 MFLOPS
+        asmFishW_2017-02-05_bmi2
+        epoch: 0.00  error: 88.65%   1287.97 MFLOPS
+        epoch: 0.13  error: 78.72%   1287.97 MFLOPS
+        epoch: 0.26  error: 50.02%   1287.16 MFLOPS
+        epoch: 0.40  error: 25.46%   1287.36 MFLOPS
+        epoch: 0.53  error: 24.25%   1287.48 MFLOPS
+        epoch: 0.66  error: 20.53%   1287.36 MFLOPS
+        epoch: 0.80  error: 10.92%   1287.45 MFLOPS
+        epoch: 0.93  error: 9.16%   1287.67 MFLOPS
+        epoch: 1.06  error: 8.73%   1287.70 MFLOPS
+        epoch: 1.20  error: 8.44%   1287.60 MFLOPS
+        epoch: 1.33  error: 8.34%   1287.53 MFLOPS
+        epoch: 1.46  error: 8.30%   1287.56 MFLOPS
+        epoch: 1.60  error: 7.86%   1287.60 MFLOPS
+        epoch: 1.73  error: 7.35%   1287.53 MFLOPS
+        epoch: 1.86  error: 7.87%   1287.48 MFLOPS
+        epoch: 2.00  error: 7.21%   1287.51 MFLOPS
+        epoch: 2.13  error: 7.37%   1287.54 MFLOPS
+        epoch: 2.26  error: 7.23%   1287.50 MFLOPS
+        epoch: 2.40  error: 7.21%   1287.52 MFLOPS
+        epoch: 2.53  error: 7.24%   1287.54 MFLOPS
+        epoch: 2.66  error: 6.79%   1287.56 MFLOPS
+        epoch: 2.80  error: 6.94%   1287.58 MFLOPS
+        epoch: 2.93  error: 6.87%   1287.60 MFLOPS
+        epoch: 3.06  error: 6.74%   1287.61 MFLOPS
+        epoch: 3.20  error: 6.52%   1287.58 MFLOPS
+        epoch: 3.33  error: 6.65%   1287.50 MFLOPS
+        epoch: 3.46  error: 6.36%   1287.52 MFLOPS
+        epoch: 3.60  error: 6.76%   1287.45 MFLOPS
+        epoch: 3.73  error: 6.47%   1287.47 MFLOPS
+        epoch: 3.86  error: 6.62%   1287.48 MFLOPS
  @lantonov
      Owner
 lantonov commented 12 days ago
