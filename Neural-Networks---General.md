@@ -65,7 +65,7 @@ weak king
      Owner
 lantonov commented 21 days ago • edited
 This is from Giraffe thesis:
-image
+![image](https://cloud.githubusercontent.com/assets/6498222/22777394/b9e89aee-eebb-11e6-8bdd-4724fca98a61.png)
 The evaluator network is a 4-layer network (three hidden layers plus output layer), where all hidden
 nodes use Rectied Linear activation (ReLU) [Xavier Glorot, Antoine Bordes, and Yoshua Bengio. Deep sparse rectifier networks. In Proceedings of the 14th International Conference on Articial Intelligence and Statistics. JMLRW&CP Volume, volume 15, pages 315{323, 2011; in Wikipedia], which is a modern choice that is much more recent than the traditional hyperbolic tangent and logistic activation functions, especially for
 networks with more than two hidden layers. To constrain the output between -1 and 1, the output
