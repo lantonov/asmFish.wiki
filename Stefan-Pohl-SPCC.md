@@ -2,7 +2,9 @@
 
 *This graph tends to self-update!*
 
-**Latest Website-News (2017/02/14):** Testrun of Roc 0.2 aborted - more than 4000 games played, no measureable progress to Gull 3 (+3 Elo). Next testrun: asmFish 170211 (asmFish has all new patches included, the Stockfish ultimaiq-compiles are still from 170205...). Result not before Saturday/Sunday.
+**Latest Website-News (2017/02/19):** Testrun of asmFish 170211 finished. No progress, again. Next testrun: Stockfish 170214. Result not before Saturday.
+
+**2017/02/14:** Testrun of Roc 0.2 aborted - more than 4000 games played, no measureable progress to Gull 3 (+3 Elo). Next testrun: asmFish 170211 (asmFish has all new patches included, the Stockfish ultimaiq-compiles are still from 170205...). Result not before Saturday/Sunday.
 
 **2017/02/09:** Testrun of asmFish 170202 finished. No progress. Next testrun: Roc 0.2. Result not before Wednesday. If Roc 0.2 is running stable and if it is measureable stronger than Gull 3 (Roc is derivative of Gull 3), then Roc 0.2 will replace Gull 3 as an opponent for my Stockfish- and asmFish-testruns.
 
