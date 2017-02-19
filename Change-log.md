@@ -1,3 +1,6 @@
+ * 2017-02-19 Razor Simplification
+    * Remove code that restrict using tt-moves for razoring
+    * SF 2017-02-19, bench 5667216
  * 2017-02-15 Retire loose enemies bonus
     * SF 2017-02-15, bench 5669076
  * 2017-02-14 fix faulty allocator
