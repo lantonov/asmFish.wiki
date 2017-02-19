@@ -1,4 +1,4 @@
-![](http://spcc.beepworld.de/files/stockfishaktuell.jpg)
+![http://spcc.beepworld.de/files/stockfishaktuell.jpg](http://spcc.beepworld.de/files/stockfishaktuell.jpg)
 
 *This graph tends to self-update!*
 
