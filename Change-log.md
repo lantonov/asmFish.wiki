@@ -1,3 +1,5 @@
+ * 2017-02-20 Variable tuning
+    * SF 2017-02-20, bench 5695960
  * 2017-02-19 Razor Simplification
     * Remove code that restrict using tt-moves for razoring
     * SF 2017-02-19, bench 5667216
