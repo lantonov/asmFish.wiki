@@ -1,3 +1,5 @@
+ * 2017-02-21 minimal changes to get 'keep pawns on both flanks'
+    * SF 2017-02-21, bench 6976310
  * 2017-02-20 Variable tuning
     * SF 2017-02-20, bench 5695960
  * 2017-02-19 Razor Simplification
