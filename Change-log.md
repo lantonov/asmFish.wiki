@@ -20,6 +20,7 @@
  * 2017-02-02 Simplify away QueenContactChecks
     * SF 2017-01-31, bench 5885815	
  * 2017-02-02 avoid infinite loop when gui dies; buffer input from stdin
+    * bench 5941174
  * 2017-01-29 Simplify TT penalty stat (#980)
     * SF 2017-01-29, bench 5941174   
  * 2017-01-29 penalty for a quiet ttMove that fails low
@@ -27,11 +28,16 @@
  * 2017-01-29 candidate passed pawns 
     * SF 2017-01-28, bench 5325829
  * 2017-01-28 make profiling easier to use
+    * bench 6406285
     * will create six symbols foo, bar, ooh, ahh, oops, yup that can be viewed with 'profile' cmd then print the data on conditions
- * 2017-01-28 clean up debug features	
+ * 2017-01-28 clean up debug features
+    * bench 6406285	
  * 2017-01-26 clean up stats to prep for stat penalty patch; 0.1% faster
+    * bench 6406285
  * 2017-01-25 further clean eval to prep for pawn patch; 0.4% faster
- * 2017-01-22 fix bug where large page alloc must not fail 
+    * bench 6406285
+ * 2017-01-22 fix bug where large page alloc must not fail
+    * bench 6406285 
  * 2017-01-22 Simplification of lazy threshold
     * SF 2017-01-21, bench 6406285
  * 2017-01-22 Outpost array simplification
