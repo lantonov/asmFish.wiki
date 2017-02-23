@@ -74,43 +74,61 @@
  * 2017-01-06 Remove SafeCheck (#946)
     * 2016-12-31 Implemented in Stockfish
  * 2016-12-25 Further simplify unstoppable
+    * bench 5255881
  * 2016-12-25 Fix psqt format and use smaller numbers in king psqt
+    * bench 5212921
  * 2016-12-22 Fix printing of castling rights in debug output
+    * bench 5212921
     * Castling in Chess960 FEN was shifted with 56 char 
  * 2016-12-22 Simplify threshold handling for probcut
+    * bench 5212921
     * Now probcut is at the threshold and not above it
  * 2016-12-17 Another simplification for SEE pruning
+    * bench 4556848
     * Use pawn value when pruning moves with negative SEE
  * 2016-12-17 Fix: quit after completing command line options
+    * bench 4684146
     * Removing a bug that prevented running tests using scripts like BuildTester from software.farseer.org.
 http://www.talkchess.com/forum/viewtopic.php?topic_view=threads&p=698075&t=62416
  * 2016-12-15 Fix own book loading
+    * bench 4684146
     * Own book didn't load under Fritz and Arena. Patch changes BookPath to BookFile and some USE_BOOK flags 
 
  * 2016-12-12 Simplify pruning
+    * bench 4684146
     * Don't take into account alpha and beta limits
 
  * 2016-12-11 Simplify unstoppable condition
+    * bench 5437987
     * Remove rank dependence
 
  * 2016-12-10 Fix contempt scale
-    *  A bug noted by Stefan Pohl. At contempt 15 asmFish gave a value -0.06 compared to -0.14 in Stockfish. This patch rescales to correct contempt values.
+    * bench 5884767
+    * A bug noted by Stefan Pohl. At contempt 15 asmFish gave a value -0.06 compared to -0.14 in Stockfish. This patch rescales to correct contempt values.
 
  * 2016-12-05 (2016-12-07) Pawn flank attacks
     * bench 5884767
     - This patch tweaks some pawn values to favor flank attacks. The first part of the patch increases the midgame psqt values of external pawns to launch more attacks, while the second part increases the endgame connection values for pawns on upper ranks.
  * 2016-12-04 Remove piece condition in decrease lmr reduction check
+    * bench 5807913
  * 2016-12-02 Simplify pruning rule
+    * bench 5084980
  * 2016-12-01 WeakQueen Parameter tweak
-   - New tuned values.
+    * bench 4912054
+    - New tuned values.
  * 2016-11-27 TrappedRook simplification
-   - Just remove rank checks for rook and king for TrappedRook evaluation.
+    * bench 5536128
+    - Just remove rank checks for rook and king for TrappedRook evaluation.
  * 2016-11-19 Rank based threats
+    * bench 5757843
  * 2016-11-19 Pawn shelter and pawn storm tuned
+    * bench 5773672
     * Based on SPSA tuned values
- * 2016-11-05 Non-quiet pruning tweak 
+ * 2016-11-05 Non-quiet pruning tweak
+    * bench 5513149
     * Count in the difference of static evaluation and alpha for pruning threshold.
  * 2016-11-05 Reduction Simplification
+    * bench 4735038
     * Simplify reduction formula by removing a parameter.
 
 ***
