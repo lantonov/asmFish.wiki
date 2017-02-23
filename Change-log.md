@@ -37,41 +37,64 @@
  * 2017-01-22 Outpost array simplification
     * SF 2017-01-21, bench 5828283
  * 2017-01-22 oops (rename 'Display*' to 'GD*')
+    * bench 5513149
  * 2017-01-22 ensure that TimeMng_Init matches
+    * bench 5513149
  * 2017-01-22 check time right after ponderhit
+    * bench 5513149
  * 2017-01-22 accurate search abort and fix 'go nodes'
+    * bench 5513149
  * 2017-01-21 clean up memory
+    * bench 5513149
  * 2017-01-19 add clock_gettime from vDSO
+    * bench 5513149
  * 2017-01-18 clean up evaluation
+    * bench 5513149
  * 2017-01-17 second bug fix of draw detection
+    * bench 5513149
  * 2017-01-17 dont clobber eax when testing checkers
+    * bench 5513149
  * 2017-01-17 FEN parsing: add a second check for correctly setting e.p. square (SF 2016-11-10)
+    * bench 5513149
     * now checks as sf does with the additional checks that the ep square and original pawn square is empty,
       and does not fail if these checks fail; just gives no ep square
  * 2017-01-17 Non-quiet pruning tweak (SF 2016-11-19)
+    * bench 5513149
     * plus Simplify pruning rule
     * plus Simplify pruning
     * plus Another simplification for SEE pruning
  * 2017-01-17 Start searching for a repetition from the 4th ply behind (SF 2016-11-19)
+    * bench 5757843
     * Plus threefold repetition detection
  * 2017-01-17 Fix the pawn hash failure when the pawn key is 0 (SF 2016-11-25)
+    * bench 5757843
  * 2017-01-17 Rank based threats (SF 2016-11-27)
+    * bench 5757843
     * the conditional is now branchless using IsNotPawnMasks
  * 2017-01-17 Tweak best thread selection logic (SF 2017-01-01)
+    * bench 5920493
     * Plus simplified select best thread
  * 2017-01-17 Remove HistoryStats (SF 2017-01-09)
+    * bench 5920493
  * 2017-01-17 Introduce lazy evaluation (SF 2017-01-13)
+    * bench 5367704
  * 2017-01-14 Correct a buggy "GivesCheck" function -- a patch by Moha himself!
+    * bench 4940355
     * fixes the crashes of asmFish in Fisher Random Chess
- * 2017-01-09 Simplified select best thread (#958) 
+ * 2017-01-09 Simplified select best thread (#958)
+    * bench 4940355 
     * 2017-01-09 Implemented in Stockfish. Basically revert to Tweak best thread selection logic
  * 2017-01-08 Tweak best thread selection logic
+    * bench 4940355    
     * 2017-01-01 Implemented in Stockfish
  * 2017-01-08 Don't clear EasyMove in search()
+    * bench 4940355
     * 2017-01-01 Implemented in Stockfish
  * 2017-01-07 Simplify unstoppable again (#950)
+    * bench 4940355
     * 2017-01-02 Implemented in Stockfish
  * 2017-01-06 Remove SafeCheck (#946)
+    * bench 5468995
     * 2016-12-31 Implemented in Stockfish
  * 2016-12-25 Further simplify unstoppable
     * bench 5255881
