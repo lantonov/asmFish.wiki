@@ -8,7 +8,9 @@
  * 2017-02-15 Retire loose enemies bonus
     * SF 2017-02-15, bench 5669076
  * 2017-02-14 fix faulty allocator
+    * bench 6072262
  * 2017-02-14 fix bug where syzygy was not used to filter out bad root moves
+    * bench 6072262
  * 2017-02-11 Retire small bonus in passed pawn evaluation
     * SF 2017-02-11, bench 6072262
  * 2017-02-11 A small tweak in doEasyMove()
