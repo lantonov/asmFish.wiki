@@ -1,8 +1,8 @@
-![http://spcc.beepworld.de/files/stockfishaktuell.jpg](http://spcc.beepworld.de/files/stockfishaktuell.jpg)
+![Self-updating graph from Stefan Pohl's site](http://spcc.beepworld.de/files/stockfishaktuell.jpg)
 
-*This graph tends to self-update!*
+**Latest Website-News (2017/02/25):** Testrun of Stockfish 170214 finished. No progress. Next testrun Stockfish 170223. Result not before Friday.
 
-**Latest Website-News (2017/02/19):** Testrun of asmFish 170211 finished. No progress, again. Next testrun: Stockfish 170214. Result not before Saturday.
+**2017/02/19:** Testrun of asmFish 170211 finished. No progress, again. Next testrun: Stockfish 170214. Result not before Saturday.
 
 **2017/02/14:** Testrun of Roc 0.2 aborted - more than 4000 games played, no measureable progress to Gull 3 (+3 Elo). Next testrun: asmFish 170211 (asmFish has all new patches included, the Stockfish ultimaiq-compiles are still from 170205...). Result not before Saturday/Sunday.
 
