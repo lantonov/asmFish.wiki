@@ -1,3 +1,7 @@
+ * 2017-02-25 pieces protecting king
+    * SF 2017-02-24, bench 6687377 
+ * 2017-02-25 clean up last patch a bit; unfortunately no speed gain
+    * SF 2017-02-21, bench 6976310    
  * 2017-02-21 minimal changes to get 'keep pawns on both flanks'
     * SF 2017-02-21, bench 6976310
  * 2017-02-20 Variable tuning
