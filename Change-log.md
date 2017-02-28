@@ -1,3 +1,5 @@
+ * 2017-02-28 simplify skipping of plies with helper threads
+    * SF 2017-02-27, bench 6269229
  * 2017-02-28 start of armFish
  * 2017-02-28 change definition of weak in threats calculation
     * SF 2017-02-26, bench 6269229
