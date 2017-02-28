@@ -1,3 +1,7 @@
+ * 2017-02-28 start of armFish
+ * 2017-02-28 change definition of weak in threats calculation
+    * SF 2017-02-26, bench 6269229
+ * 2017-02-28 second member of time struct is ns and not ms
  * 2017-02-25 pieces protecting king
     * SF 2017-02-24, bench 6687377 
  * 2017-02-25 clean up last patch a bit; unfortunately no speed gain
