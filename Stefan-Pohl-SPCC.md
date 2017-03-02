@@ -1,6 +1,8 @@
 ![Self-updating graph from Stefan Pohl's site](http://spcc.beepworld.de/files/stockfishaktuell.jpg)
 
-**Latest Website-News (2017/02/25):** Testrun of Stockfish 170214 finished. No progress. Next testrun Stockfish 170223. Result not before Friday.
+**Latest Website-News (2017/03/02):** Testrun of Stockfish 170223 finished. No progress (for more than 2 months, now...). Next testrun asmFish 170301. Result not before Wednesday.
+
+**2017/02/25:** Testrun of Stockfish 170214 finished. No progress. Next testrun Stockfish 170223. Result not before Friday.
 
 **2017/02/19:** Testrun of asmFish 170211 finished. No progress, again. Next testrun: Stockfish 170214. Result not before Saturday.
 
