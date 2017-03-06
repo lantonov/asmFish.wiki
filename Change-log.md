@@ -1,5 +1,46 @@
  * 2017-03-06 Allow pruning advanced pawn pushes if not near endgame
     * SF 2017-03-06, bench 5803228
+
+Testing stockfish march 5 with bench signature 5803228.
+
+windows 8.1:
+
+"bench 128 1 16 default depth" -> 23,390,246
+average of four runs in Knps, std dev around 6 Knps:
+pedantFishW_popcnt 2,605
+ultima_popcnt      2,227
+abroke_popcnt      2,062
+pedantFishW_bmi2   2,649
+ultima_bmi2        2,293
+abroke_bmi2        2,154
+
+1 thread, pedantFishW_popcnt is 16.9% faster than ultima popcnt build.
+1 thread, pedantFishW_bmi2 is 15.5% faster than ultima bmi2 build.
+
+
+"bench 128 4 20 default depth" -> approx 220,000,000
+average of five runs, std dev around 100 Knps:
+pedantFishW_popcnt 9,606
+ultima_popcnt      8,276
+abroke_popcnt      7,660
+pedantFishW_bmi2   9,680
+ultima_bmi2        8,430
+abroke_bmi2        7,932
+
+4 threads, pedantFishW_bmi2 is 16% faster than ultima bmi2 builds.
+4 threads, pedantFishW_popcnt is 14% faster than ultima popcnt builds.
+
+
+same machine, ubuntu 14:
+1 thread, pedantFishL_bmi2 is 2-3% faster than pedantFishW_bmi2.
+
+1 thread, pedantFishL_popcnt only 13.5% faster than aboke popcnt builds.
+1 thread, pedantFishL_bmi2 only 11.5% faster than abroke bmi2 builds.
+
+
+****** conclusion ********
+There is about a 4% performance hit for gcc on windows relative to linux.
+
  * 2017-02-28 clean up and put variables in more logical place
  * 2017-02-28 simplify skipping of plies with helper threads
     * SF 2017-02-27, bench 6269229
