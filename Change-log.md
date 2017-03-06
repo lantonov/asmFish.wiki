@@ -1,3 +1,5 @@
+ * 2017-03-06 Allow pruning advanced pawn pushes if not near endgame
+    * SF 2017-03-06, bench 5803228
  * 2017-02-28 clean up and put variables in more logical place
  * 2017-02-28 simplify skipping of plies with helper threads
     * SF 2017-02-27, bench 6269229
