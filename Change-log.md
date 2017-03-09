@@ -1,3 +1,6 @@
+ * 2017-03-09 nonfunctional "Always have counterMoves associated" and rearrange some code;
+    * 0.3%-0.4% faster
+    * SF 2017-03-09, bench 5803228
  * 2017-03-06 Allow pruning advanced pawn pushes if not near endgame
     * SF 2017-03-06, bench 5803228
 
