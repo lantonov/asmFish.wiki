@@ -1,5 +1,5 @@
  * 2017-03-15 tighter register usage in Do_Move
-    * 0.4% faster measured with Build Tester
+    * 0.4% faster measured with Build Tester, bench 5803228
  * 2017-03-09 nonfunctional "Always have counterMoves associated" and rearrange some code;
     * 0.3%-0.4% faster
     * SF 2017-03-09, bench 5803228
