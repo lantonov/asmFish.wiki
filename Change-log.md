@@ -1,3 +1,7 @@
+ * 2017-03-28 Skip quiet moves based on moveCount pruning threshold and history stats
+    * SF 2017-03-19, bench 5919519
+ * 2017-03-28 Pawns count imbalance table
+    * SF 2017-03-17, bench 6128779
  * 2017-03-15 tighter register usage in Do_Move
     * 0.4% faster measured with Build Tester, bench 5803228
  * 2017-03-09 nonfunctional "Always have counterMoves associated" and rearrange some code;
