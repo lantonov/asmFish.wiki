@@ -1,3 +1,5 @@
+  * 2017-03-28 Simplify ThreatBySafePawn scoring
+    * SF 2017-03-25, bench 6197938 
  * 2017-03-28 Singular extension and check extension tweak
     * SF 2017-03-25, bench 6170444    
  * 2017-03-28 Skip quiet moves based on moveCount pruning threshold and history stats
