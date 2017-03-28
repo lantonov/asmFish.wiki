@@ -1,4 +1,6 @@
-  * 2017-03-28 Simplify ThreatBySafePawn scoring
+ * 2017-03-28 dont print infinity as a score
+    * bug fix of Issue #38, bench 6197938 
+ * 2017-03-28 Simplify ThreatBySafePawn scoring
     * SF 2017-03-25, bench 6197938 
  * 2017-03-28 Singular extension and check extension tweak
     * SF 2017-03-25, bench 6170444    
