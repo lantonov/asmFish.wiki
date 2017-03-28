@@ -1,3 +1,5 @@
+ * 2017-03-28 Singular extension and check extension tweak
+    * SF 2017-03-25, bench 6170444    
  * 2017-03-28 Skip quiet moves based on moveCount pruning threshold and history stats
     * SF 2017-03-19, bench 5919519
  * 2017-03-28 Pawns count imbalance table
