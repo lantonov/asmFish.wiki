@@ -1,4 +1,6 @@
-  * 2017-03-30 final fix for printing values
+ * 2017-04-03 Don't update TT at excluded move ply
+    * SF 2017-03-03, bench 6861050
+ * 2017-03-30 final fix for printing values
     * bug fix of Issues #39 and #40, bench 6197938
  * 2017-03-28 dont print infinity as a score
     * bug fix of Issue #38, bench 6197938 
