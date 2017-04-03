@@ -1,7 +1,7 @@
  * 2017-04-03 clean up parsing of syzygypath
     * bug fix of Issue #42, bench 6861050
  * 2017-04-03 Don't update TT at excluded move ply
-    * SF 2017-03-03, bench 6861050
+    * SF 2017-04-03, bench 6861050
  * 2017-03-30 final fix for printing values
     * bug fix of Issues #39 and #40, bench 6197938
  * 2017-03-28 dont print infinity as a score
