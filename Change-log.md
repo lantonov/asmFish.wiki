@@ -1,3 +1,5 @@
+ * 2017-04-03 clean up parsing of syzygypath
+    * bug fix of Issue #42, bench 6861050
  * 2017-04-03 Don't update TT at excluded move ply
     * SF 2017-03-03, bench 6861050
  * 2017-03-30 final fix for printing values
