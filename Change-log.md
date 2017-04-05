@@ -1,3 +1,6 @@
+ * 2017-04-05 Prepare to make Matefinder executables
+ * 2017-04-05 add USE_MATEFINDER assemble option
+    * + code for Matefinder, bench 6861050
  * 2017-04-03 clean up parsing of syzygypath
     * bug fix of Issue #42, bench 6861050
  * 2017-04-03 Don't update TT at excluded move ply
