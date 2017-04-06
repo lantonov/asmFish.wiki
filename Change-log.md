@@ -1,4 +1,4 @@
- * 2017-04-06 oops (remove an extra skip)
+ * 2017-04-06 oops (remove an extra skip) (Matefinder)
  * 2017-04-06 bug fix - restore stack BEFORE skipping (Matefinder)
  * 2017-04-05 Prepare to make Matefinder executables
  * 2017-04-05 add USE_MATEFINDER assemble option
