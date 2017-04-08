@@ -1,3 +1,7 @@
+ * 2017-04-08 Fix zugzwang pruning issues
+    * SF 2017-04-08, bench 6259071
+ * 2017-04-08 Standardize stat penalty bench 6207458
+    * SF 2017-04-08, SF bench 6340591 (see issue #1058 raised by tthsqe12)
  * 2017-04-06 oops (remove an extra skip) (Matefinder)
  * 2017-04-06 bug fix - restore stack BEFORE skipping (Matefinder)
  * 2017-04-05 Prepare to make Matefinder executables
