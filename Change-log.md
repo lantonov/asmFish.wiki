@@ -1,3 +1,5 @@
+ * 2017-04-09 CSE for reductions lookup
+    * 0.3%-0.4% faster, bench 6259071
  * 2017-04-08 Fix zugzwang pruning issues
     * SF 2017-04-08, bench 6259071
  * 2017-04-08 Standardize stat penalty bench 6207458
