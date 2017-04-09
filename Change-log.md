@@ -1,3 +1,5 @@
+ * 2017-04-09 Remove minimum to contribution from king danger to score
+    * SF 2017-04-09, bench 7027489
  * 2017-04-09 CSE for reductions lookup
     * 0.3%-0.4% faster, bench 6259071
  * 2017-04-08 Fix zugzwang pruning issues
