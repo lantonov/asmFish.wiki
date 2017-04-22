@@ -1,3 +1,9 @@
+ * 2017-04-23 Move-Count Formula Tweak
+    * SF 2017-04-17, bench 5960754
+ * 2017-04-23 Remove cap from space score contribution and increase bonus
+    * SF 2017-04-17, bench 6188591
+ * 2017-04-23 Doubled and supported pawns
+    * SF 2017-04-16, bench 5995472
  * 2017-04-09 Remove minimum to contribution from king danger to score
     * SF 2017-04-09, bench 7027489
  * 2017-04-09 CSE for reductions lookup
