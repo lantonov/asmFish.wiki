@@ -1,4 +1,4 @@
- * 2017-04-23 Move-Count Formula Tweak
+ * 2017-04-23 Move-Count Formula Tweak, bench 6196226
     * SF 2017-04-17, bench 5960754
  * 2017-04-23 Remove cap from space score contribution and increase bonus
     * SF 2017-04-17, bench 6188591
