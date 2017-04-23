@@ -7,11 +7,11 @@
     * SF 2017-04-20, bench 6581936
  * 2017-04-23 Partial insertion sort
     * SF 2017-04-20, bench 6256522
- * 2017-04-23 Move-Count Formula Tweak, bench 6196226
+ * 2017-04-22 Move-Count Formula Tweak, bench 6196226
     * SF 2017-04-17, bench 5960754
- * 2017-04-23 Remove cap from space score contribution and increase bonus
+ * 2017-04-22 Remove cap from space score contribution and increase bonus
     * SF 2017-04-17, bench 6188591
- * 2017-04-23 Doubled and supported pawns
+ * 2017-04-22 Doubled and supported pawns
     * SF 2017-04-16, bench 5995472
  * 2017-04-09 Remove minimum to contribution from king danger to score
     * SF 2017-04-09, bench 7027489
