@@ -1,3 +1,12 @@
+ * 2017-04-23 fix crash on syzygypath = <empty>
+ * 2017-04-23 Sort moves partially: linear depth dependence, bench 6245068
+    * SF 2017-04-23, bench 6065528
+ * 2017-04-23 King safety parameters improved
+    * SF 2017-04-23, bench 6121479
+ * 2017-04-23 simplify logic for history based pruning
+    * SF 2017-04-20, bench 6581936
+ * 2017-04-23 Partial insertion sort
+    * SF 2017-04-20, bench 6256522
  * 2017-04-23 Move-Count Formula Tweak, bench 6196226
     * SF 2017-04-17, bench 5960754
  * 2017-04-23 Remove cap from space score contribution and increase bonus
