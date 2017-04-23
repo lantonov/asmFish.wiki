@@ -1,4 +1,4 @@
- * 2017-04-23 fix crash on syzygypath = <empty>
+ * 2017-04-23 fix crash on syzygypath = &lt;empty&gt;
  * 2017-04-23 Sort moves partially: linear depth dependence, bench 6245068
     * SF 2017-04-23, bench 6065528
  * 2017-04-23 King safety parameters improved
