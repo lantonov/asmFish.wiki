@@ -7,7 +7,7 @@
     * SF 2017-04-20, bench 6581936
  * 2017-04-23 Partial insertion sort
     * SF 2017-04-20, bench 6256522
- * 2017-04-22 Move-Count Formula Tweak, bench 6196226
+ * 2017-04-22 Move-Count Formula Tweak, **bench 6196226**
     * SF 2017-04-17, bench 5960754
  * 2017-04-22 Remove cap from space score contribution and increase bonus
     * SF 2017-04-17, bench 6188591
