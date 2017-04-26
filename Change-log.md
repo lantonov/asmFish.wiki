@@ -1,3 +1,4 @@
+ * 2017-04-26 fix fatal bug in book move_undo, bench 6065528
  * 2017-04-26 Zero unused constant
     * SF 2017-04-26, bench 6065528
  * 2017-04-26 try bookdepth option and ponder in book, bench 6065528
