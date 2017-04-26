@@ -1,4 +1,4 @@
- * 2017-04-26 try bookdepth option and ponder in book
+ * 2017-04-26 try bookdepth option and ponder in book, bench 6065528
  * 2017-04-24 set precision in transcendental functions
     * fixes bench in Windows pedantFishes to be the same as in SF, bench 6065528
  * 2017-04-23 fix crash on syzygypath = &lt;empty&gt;
