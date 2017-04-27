@@ -1,3 +1,4 @@
+ * 2017-04-27 fix typo in Book_Probe_NegDepth
  * 2017-04-26 fix fatal bug in book move_undo, bench 6065528
  * 2017-04-26 Zero unused constant
     * SF 2017-04-26, bench 6065528
