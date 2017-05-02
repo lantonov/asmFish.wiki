@@ -1,8 +1,8 @@
- * 2017-04-30 Don't do InCheck Pruning at the root of QS 
+ * 2017-05-02 Don't do InCheck Pruning at the root of QS 
     * SF 2017-04-29, bench 5934421 
- * 2017-04-30 Remove cap in kingDanger initialization
+ * 2017-05-02 Remove cap in kingDanger initialization
     * SF 2017-04-29, bench 5872717
- * 2017-04-30 Copy killers in the movepicker
+ * 2017-05-02 Copy killers in the movepicker
     * SF 2017-04-29, bench 6465887
  * 2017-04-28 properly clean up in tablebase core
  * 2017-04-27 fix typo in Book_Probe_NegDepth
