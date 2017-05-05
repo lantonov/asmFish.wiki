@@ -1,6 +1,9 @@
 ![Self-updating graph from Stefan Pohl's site](http://spcc.beepworld.de/files/stockfishaktuell.jpg)
 
-**Latest Website-News (2017/04/03):** Testrun of asmFish 170328 finished. Finally, there seems to be a small progress. But to be sure about that, we have to wait for the next Stockfish testrun. Testrun of Stockfish 170402 started. Result not before Sunday.
+**Latest Website-News (2017/05/05):** Testrun of asmFish 170426 finished. Stockfish 170423 made a big step forward (+10 Elo)... To be sure about that impressive progress, the testrun of asmFish 170426 was started (including the same patches as Stockfish 170423). Now, we see, that asmFish 170426 made a big progress, too (+12 Elo to asmFish 170328). So, both results are very similar and we can be sure, that the latest patches in the Stockfish-code are a big step forward!
+The next testrun of Stockfish will start, when a fast compile of a May 2017-Stockfish is online.
+
+**2017/04/03:** Testrun of asmFish 170328 finished. Finally, there seems to be a small progress. But to be sure about that, we have to wait for the next Stockfish testrun. Testrun of Stockfish 170402 started. Result not before Sunday.
 
 **2017/03/12:** Testrun of Stockfishish 170305 finished. Next testrun: asmFish 170310. Result not before Sunday.
 
