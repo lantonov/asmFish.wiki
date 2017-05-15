@@ -1,3 +1,5 @@
+ * 2017-05-15 Fix multiPV issue #502 
+    * SF 2017-05-04, bench 5934421
  * 2017-04-30 Don't do InCheck Pruning at the root of QS 
     * SF 2017-04-29, bench 5934421 
  * 2017-04-30 Remove cap in kingDanger initialization
