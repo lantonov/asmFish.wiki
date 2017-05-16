@@ -1,3 +1,14 @@
+ * 2017-05-16 Limit king ring to eight squares 
+    * SF 2017-05-16, bench 6121121
+ * 2017-05-16 remove files
+    * files connected to pedantFish, bench 6107863
+ * 2017-05-16 swap(asmFish,pedantFish); delete(pedantFish), bench 6107863 
+ * 2017-05-16 Linear Protector bonus by distance 
+    * SF 2017-05-08, bench 6107863
+ * 2017-05-16 King safety and rook mobility parameters tweak 
+    * SF 2017-05-08, bench 6506664
+ * 2017-05-16 Bonus for pawn sacrifice which creates passed pawn 
+    * SF 2017-05-08, bench 5639223
  * 2017-05-15 Fix multiPV issue #502 
     * SF 2017-05-04, bench 5934421
  * 2017-04-30 Don't do InCheck Pruning at the root of QS 
