@@ -1,3 +1,5 @@
+ * 2017-05-19 armFish update
+ * 2017-05-19 update armFish
  * 2017-05-16 Limit king ring to eight squares 
     * SF 2017-05-16, bench 6121121
  * 2017-05-16 remove files
