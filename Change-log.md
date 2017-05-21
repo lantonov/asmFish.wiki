@@ -1,5 +1,7 @@
+ * 2017-05-21 Do check analysis later in the game
+    * SF 2017-05-18, bench 5975183
  * 2017-05-21 Use a fraction of king danger in endgame score
-    * SF 2016-11-21, bench 5961548
+    * SF 2017-05-18, bench 5961548
  * 2017-05-21 reduce max time between timer checks, bench 6121121
  * 2017-05-21 implement non-functional patch Fix the pawn hash failure when the pawn key is 0, bench 6121121
     * SF 2016-11-21, non-functional
