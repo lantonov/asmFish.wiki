@@ -1,3 +1,4 @@
+ * 2017-05-21 fix tb issues, bench 5975183
  * 2017-05-21 Do check analysis later in the game
     * SF 2017-05-18, bench 5975183
  * 2017-05-21 Use a fraction of king danger in endgame score
