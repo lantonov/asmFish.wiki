@@ -1,3 +1,8 @@
+ * 2017-05-21 Use a fraction of king danger in endgame score
+    * SF 2016-11-21, bench 5961548
+ * 2017-05-21 reduce max time between timer checks, bench 6121121
+ * 2017-05-21 implement non-functional patch Fix the pawn hash failure when the pawn key is 0, bench 6121121
+    * SF 2016-11-21, non-functional
  * 2017-05-19 armFish update
  * 2017-05-19 update armFish
  * 2017-05-16 Limit king ring to eight squares 
