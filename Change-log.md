@@ -1,3 +1,5 @@
+ * 2017-05-23 armFish update / additions
+    * everything but eval and syzygy written; completely untested
  * 2017-05-22 Evasion pruning tweak
     * SF 2017-05-22, bench 6469989
  * 2017-05-21 fix tb issues, bench 5975183
