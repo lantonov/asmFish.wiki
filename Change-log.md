@@ -1,3 +1,7 @@
+ * 2017-05-25 remove MAP_GROWSDOWN
+    * now asmFish and armFish can run on Bash on Ubuntu for Windows 10
+ * 2017-05-25 armFish updates
+    * big changes in search and evaluation
  * 2017-05-23 armFish update / additions
     * everything but eval and syzygy written; completely untested
  * 2017-05-22 Evasion pruning tweak
