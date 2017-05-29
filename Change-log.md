@@ -1,3 +1,4 @@
+ * 2017-05-29 update armFish; bench depth 5 works 
  * 2017-05-25 remove MAP_GROWSDOWN
     * now asmFish and armFish can run on Bash on Ubuntu for Windows 10
  * 2017-05-25 armFish updates
