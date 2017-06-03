@@ -1,6 +1,8 @@
 ![Self-updating graph from Stefan Pohl's site](http://spcc.beepworld.de/files/stockfishaktuell.jpg)
 
-**Latest Website-News (2017/05/18):** Testrun of asmFish 170502 finished. No progress, but no measureable regression, too. So, the result of Stockfish 170503 was perhaps an "statistical accident". Time will tell. Next testrun is Komodo 11 (will start on Monday, when Komodo 11 is released). And after that testrun, the next Stockfish testrun will follow.
+**Latest Website-News (2017/06/03):** Testrun of Stockfish 170526 finished. Now +30 Elo to Stockfish 8 - nice. Next testrun: asmFish 170522. Result not before Friday.
+
+**2017/05/18:** Testrun of asmFish 170502 finished. No progress, but no measureable regression, too. So, the result of Stockfish 170503 was perhaps an "statistical accident". Time will tell. Next testrun is Komodo 11 (will start on Monday, when Komodo 11 is released). And after that testrun, the next Stockfish testrun will follow.
 The huge opening-book testrun is still running - result not before Saturday.
 
 **2017/05/05:** Testrun of asmFish 170426 finished. Stockfish 170423 made a big step forward (+10 Elo)... To be sure about that impressive progress, the testrun of asmFish 170426 was started (including the same patches as Stockfish 170423). Now, we see, that asmFish 170426 made a big progress, too (+12 Elo to asmFish 170328). So, both results are very similar and we can be sure, that the latest patches in the Stockfish-code are a big step forward!
