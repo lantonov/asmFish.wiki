@@ -1,5 +1,5 @@
  * 2017-06-09 Add evaluation code to armFish and extra code including Neural Net
-   * bench 6121121
+   * armFish bench 6121121
  * 2017-06-09 update armFish to Limit king ring to eight squares
  * 2017-05-30 various bug fixes in search for armFish
  * 2017-05-29 update armFish; bench depth 5 works 
