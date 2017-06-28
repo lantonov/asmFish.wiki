@@ -1,4 +1,6 @@
  * 2017-06-28 arm & asm: some micro optimizations in Search
+   * asmFish: bench 5725676, nps 2041967
+   * armFish: bench 5725676, nps 334404
  * 2017-06-28 arm: Increase reduction if tt-move is a capture
    * SF 2017-06-22, bench 5725676
  * 2017-06-28 arm: Fix four data races
