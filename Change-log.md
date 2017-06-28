@@ -6,7 +6,7 @@
    * SF 2017-06-22, bench 5725676
  * 2017-06-28 arm: Fix four data races
    * SF 2017-06-21, bench 6599721
- * 2017-06-28 Don't score as an immediate draw 2-fold repetitions of the root position
+ * 2017-06-28 arm: Don't score as an immediate draw 2-fold repetitions of the root position
    * SF 2017-06-06, bench 6599721
  * 2017-06-28 arm: Evasion Pruning Tweak
    * SF 2017-05-22, bench 6469989
