@@ -1,3 +1,4 @@
+ * 2017-06-28 arm: play with Move_Do
  * 2017-06-28 arm & asm: some micro optimizations in Search
    * asmFish: bench 5725676, nps 2041967
    * armFish: bench 5725676, nps 334404
