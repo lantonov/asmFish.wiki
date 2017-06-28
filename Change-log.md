@@ -1,3 +1,23 @@
+ * 2017-06-28 arm & asm: some micro optimizations in Search
+ * 2017-06-28 arm: Increase reduction if tt-move is a capture
+   * SF 2017-06-22, bench 5725676
+ * 2017-06-28 arm: Fix four data races
+   * SF 2017-06-21, bench 6599721
+ * 2017-06-28 Don't score as an immediate draw 2-fold repetitions of the root position
+   * SF 2017-06-06, bench 6599721
+ * 2017-06-28 arm: Evasion Pruning Tweak
+   * SF 2017-05-22, bench 6469989
+ * 2017-06-28 arm: Do check analysis later in the game
+   * SF 2017-05-18, bench 5975183
+ * 2017-06-28 arm: Use a fraction of king danger in endgame score
+   * SF 2017-05-18, bench 5961548
+ * 2017-06-28 magics test in debug
+ * 2017-06-27 clean up and eliminate some uses of sbb
+ * 2017-06-27 Increase reduction if tt-move is a capture
+   * SF 2017-06-22, bench 5725676
+ * 2017-06-27 Don't score as an immediate draw 2-fold repetitions of the root position
+   * SF 2017-06-06, bench 6599721
+ * 2017-06-27 remove pedantic option, bench 6469989
  * 2017-06-09 Add extra code including Neural Net
  * 2017-06-09 update armFish to Limit king ring to eight squares
    * armFish bench 6121121
