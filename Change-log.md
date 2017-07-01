@@ -1,3 +1,4 @@
+ * 2017-07-01 add "Variety" option
  * 2017-06-30 some hopeful speed improvements for arm
    * bench 5725676, nps 339903
  * 2017-06-28 arm: play with Move_Do
