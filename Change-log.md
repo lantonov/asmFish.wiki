@@ -1,5 +1,10 @@
- * 2017-07-01 add "Variety" option
- * 2017-06-30 some hopeful speed improvements for arm
+ * 2017-07-04 asm: fix eval bugs
+   * bench 5725676, nps 2052949
+ * 2017-07-04 arm: fix several bugs in evaluation
+   * bench 5725676, nps 343389
+ * 2017-07-04 arm: acquire and release on shared memory
+ * 2017-07-01 asm: add "Variety" option
+ * 2017-06-30 arm: some hopeful speed improvements
    * bench 5725676, nps 339903
  * 2017-06-28 arm: play with Move_Do
  * 2017-06-28 arm & asm: some micro optimizations in Search
