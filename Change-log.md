@@ -1,3 +1,7 @@
+ * 2017-07-09 Queen vs. Minors imbalance
+   * SF 2017-07-08, bench 6258930
+ * 2017-07-09 fix for arm and other slight bug fix for asm
+ * 2017-07-09 ensure that search threads get rootmoves in the order determined by the piecelists in the gui thread
  * 2017-07-04 asm: fix eval bugs
    * bench 5725676, nps 2052949
  * 2017-07-04 arm: fix several bugs in evaluation
