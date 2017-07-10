@@ -1,3 +1,4 @@
+ * 2017-07-10 use per thread random seeds
  * 2017-07-09 Queen vs. Minors imbalance
    * SF 2017-07-08, bench 6258930
  * 2017-07-09 fix for arm and other slight bug fix for asm
