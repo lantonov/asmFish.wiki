@@ -1,3 +1,8 @@
+ * 2017-08-02 Tweak connected pawns seed[] array values
+   * SF 2017-08-02, bench 5608839
+ * 2017-08-02 Rework the 'unsupported' penalty into a 'supported' bonus
+   * SF 2017-08-02, bench 5581946 
+ * 2017-08-02 _ExitProcess and _WriteOut works for mac os (asm)
  * 2017-07-30 format MovePickMacros.arm
  * 2017-07-30 format Move_IsLegal.arm
  * 2017-07-30 format CheckTime.arm
