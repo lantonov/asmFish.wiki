@@ -1,3 +1,4 @@
+ * 2017-08-02 timing and memory works for mac os (asm)
  * 2017-08-02 Tweak connected pawns seed[] array values
    * SF 2017-08-02, bench 5608839
  * 2017-08-02 Rework the 'unsupported' penalty into a 'supported' bonus
