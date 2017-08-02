@@ -1,3 +1,45 @@
+ * 2017-07-30 format MovePickMacros.arm
+ * 2017-07-30 format Move_IsLegal.arm
+ * 2017-07-30 format CheckTime.arm
+ * 2017-07-30 format Pawn.arm
+ * 2017-07-30 format Evaluate.arm
+ * 2017-07-29 format guts/Thread.arm
+ * 2017-07-29 format ThreadPool.arm
+ * 2017-07-29 format Move_IsPseudoLegal.arm
+ * 2017-07-29 format Move_GivesCheck.arm
+ * 2017-07-29 format SearchMacros.arm
+ * 2017-07-29 format QSearchMacros.arm 
+ * 2017-07-28 fix bug in avx macros (asm)
+ * 2017-07-28 unify debugging; identical binaries (asm & arm)
+ * 2017-07-27 do not update pos.state in do_move; formatting (asm & arm)
+ * 2017-07-27 remove chess960 parameter from PrintUciMove (asm & arm)
+ * 2017-07-27 x64: add PrintFancy function (asm)
+ * 2017-07-27 final format of OsLinux.arm
+ * 2017-07-26 fix label alignment for object format (asm)
+ * 2017-07-26 fix wrong name; fix issue #65 (Matefinder)
+ * 2017-07-26 merge everything into code+data+bss; also make an X version for assembling to object format (asm)
+ * 2017-07-26 format QSearchMacros.arm; identical binaries
+ * 2017-07-26 format SeeTest.arm; identical binaries
+ * 2017-07-26 format Castling.arm; identical binaries
+ * 2017-07-26 format Limits.arm; identical binaries
+ * 2017-07-26 fix invisible thread bug (arm)
+ * 2017-07-26 format Thread.arm; identical binaries
+ * 2017-07-26 format CheckTime.arm; identical binaries
+ * 2017-07-26 add makefile for armFish
+ * 2017-07-25 format OsLinux.asm; identical stripped binaries
+ * 2017-07-25 format Math.arm; no functional change
+ * 2017-07-24 fix printing of 960 castling (arm)
+ * 2017-07-24 Tuned PSQT using a custom tuner
+   * SF 2017-07-24, bench 5878420
+ * 2017-07-24 Simplify aspiration window: Don't modify alpha-window on fail-high
+   * SF 2017-07-24, bench 5875983
+ * 2017-07-24 fix bug in KBPPKB (arm)
+ * 2017-07-24 unify debugging (asm & arm)
+ * 2017-07-23 fix crash in KBPPKB (arm)
+ * 2017-07-23 Provide selective search depth info for each pv move; remove USE_SELDEPTH option
+   * SF 2017-07-14, bench 6258930
+ * 2017-07-23 fix bug in KRPKB scale (asm & arm)
+ * 2017-07-23 fix broken reallocator (arm)
  * 2017-07-10 use per thread random seeds
  * 2017-07-09 Queen vs. Minors imbalance
    * SF 2017-07-08, bench 6258930
