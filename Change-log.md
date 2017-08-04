@@ -1,3 +1,4 @@
+ * 2017-08-04 use proper stat struct for linux and os x
  * 2017-08-04 add mac executable for prelim testing
  * 2017-08-04 get mac version working; no functional change
  * 2017-08-02 update main asm readme
