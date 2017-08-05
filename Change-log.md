@@ -1,3 +1,5 @@
+ * 2017-08-05 clean up some strings (asm)
+ * 2017-08-05 fix ttsave and tthash (asm)
  * 2017-08-04 add newline for arm PrintFancy
  * 2017-08-04 use proper stat struct for linux and os x (asm)
  * 2017-08-04 add mac executable for prelim testing
