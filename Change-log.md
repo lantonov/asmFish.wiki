@@ -1,3 +1,6 @@
+ * 2017-08-06 fix go infinite; analysis mode works now (arm)
+ * 2017-08-06 add file create mode for mac
+ * 2017-08-06 some size optimization (asm)
  * 2017-08-05 clean up some strings (asm)
  * 2017-08-05 fix ttsave and tthash (asm)
  * 2017-08-04 add newline for arm PrintFancy
