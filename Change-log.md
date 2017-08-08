@@ -1,4 +1,5 @@
- * 2017-08-07 error checking after fen
+ * 2017-08-07 error checking after fen (asm & arm)
+   * gives an error message after input of incorrect FEN
  * 2017-08-06 fix go infinite; analysis mode works now (arm)
  * 2017-08-06 add file create mode for mac
  * 2017-08-06 some size optimization (asm)
