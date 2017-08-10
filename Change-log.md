@@ -1,3 +1,5 @@
+ * 2017-08-10 clean up TablebaseCore.asm a bit (asm)
+ * 2017-08-10 simplify syzygy code (asm)
  * 2017-08-07 error checking after fen (asm & arm)
    * gives an error message after input of incorrect FEN
  * 2017-08-06 fix go infinite; analysis mode works now (arm)
