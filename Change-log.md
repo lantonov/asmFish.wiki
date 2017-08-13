@@ -1,3 +1,4 @@
+ * 2017-08-13 x86: tidy up tb code (asm)
  * 2017-08-10 clean up TablebaseCore.asm a bit (asm)
  * 2017-08-10 simplify syzygy code (asm)
  * 2017-08-07 error checking after fen (asm & arm)
