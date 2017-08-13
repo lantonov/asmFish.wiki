@@ -1,3 +1,5 @@
+ * 2017-08-13 x86: include Print_Fen only when needed
+ * 2017-08-13 arm: add syzygy
  * 2017-08-13 x86: tidy up tb code (asm)
  * 2017-08-10 clean up TablebaseCore.asm a bit (asm)
  * 2017-08-10 simplify syzygy code (asm)
