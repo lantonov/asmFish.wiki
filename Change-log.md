@@ -1,3 +1,5 @@
+ * 2017-08-14 arm: acquire and release shared byte in tbcore
+ * 2017-08-14 arm: fix bug in PosIsDraw
  * 2017-08-13 x86: include Print_Fen only when needed
  * 2017-08-13 arm: add syzygy
  * 2017-08-13 x86: tidy up tb code (asm)
