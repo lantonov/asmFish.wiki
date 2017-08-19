@@ -1,3 +1,6 @@
+ * 2017-08-18 Time management simplification (asm & arm)
+   * SF 2017-08-17, bench 5608839
+ * 2017-08-18 some silly formatting (asm)
  * 2017-08-14 arm: fix assembling error
  * 2017-08-14 arm: acquire and release shared byte in tbcore
  * 2017-08-14 arm: fix bug in PosIsDraw
