@@ -1,3 +1,4 @@
+ * 2017-08-19 fix file size (mac)
  * 2017-08-18 added object files ready to be linked (mac)
  * 2017-08-18 Time management simplification (asm & arm)
    * SF 2017-08-17, bench 5608839
