@@ -1,3 +1,5 @@
+ * 2017-08-25 some warning messages on linux (asm & arm)
+ * 2017-08-25 fix printing of node numbers (asm)
  * 2017-08-19 fix file size (mac)
  * 2017-08-18 added object files ready to be linked (mac)
  * 2017-08-18 Time management simplification (asm & arm)
