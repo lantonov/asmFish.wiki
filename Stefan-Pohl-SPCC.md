@@ -1,6 +1,8 @@
 ![Self-updating graph from Stefan Pohl's site](http://spcc.beepworld.de/files/stockfishaktuell.jpg)
 
-**Latest Website-News (2017/06/03):** Testrun of Stockfish 170526 finished. Now +30 Elo to Stockfish 8 - nice. Next testrun: asmFish 170522. Result not before Friday.
+**Latest Website-News (2017/09/25):** Testrun of asmBrainFish 170825 finished. asmBrainFish is asmFish 170825 using a polyglot-version of the latest Cerebellum-Library (not generated automatically by asmFish, but manually by Thomas Zipproth himself, to avoid move-loops and draws out of the Library (the polyglot-version, asmFish generates automatically, does not prevent these problems and plays weaker!)). Download Cerebellum in BrainFish-format and Polyglot-format: here
+
+**2017/06/03:** Testrun of Stockfish 170526 finished. Now +30 Elo to Stockfish 8 - nice. Next testrun: asmFish 170522. Result not before Friday.
 
 **2017/05/18:** Testrun of asmFish 170502 finished. No progress, but no measureable regression, too. So, the result of Stockfish 170503 was perhaps an "statistical accident". Time will tell. Next testrun is Komodo 11 (will start on Monday, when Komodo 11 is released). And after that testrun, the next Stockfish testrun will follow.
 The huge opening-book testrun is still running - result not before Saturday.
