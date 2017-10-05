@@ -1,3 +1,104 @@
+* 2017-10-04 include Matefinder option in make.bat
+* 2017-10-04 update fasmg and fasmg.exe to the version of 2017-10-04 (hxhsr)
+* 2017-10-04 define include variable for base versions
+* 2017-10-04 fix pe setting bug
+* 2017-10-04 do not clear screen after assembling
+* 2017-10-03 make.bat file with a menu
+* 2017-10-03 update readme
+* 2017-10-03 update readme
+* 2017-10-03 update readme
+* 2017-10-03 add windows make file
+* 2017-10-02 arm trim
+* 2017-10-02 arm trim evaluation
+* 2017-10-02 Good bishops on the main diagonals
+  * SF 2017-10-02, bench 5620312
+* 2017-10-01 further slimming
+* 2017-10-01 eliminate double jumps
+* 2017-10-01 arm Decrease reduction for exact PV nodes
+  * SF 2017-09-30, bench 5742466
+* 2017-10-01 arm Tweak statScore condition
+  * SF 2017-09-22, bench 5037819
+* 2017-10-01 arm Score unopposed weak pawns only if majors
+  * SF 2017-09-12, bench 6259498
+* 2017-10-01 arm Extend ShelterWeakness array by dimension isKingFile
+  * SF 2017-09-09, bench 5322108
+* 2017-10-01 arm Streamline reduction based on movecount
+  * SF 2017-09-05, bench 6351176
+* 2017-10-01 arm Adjust moveCount history only at LMR
+  * SF 2017-08-31, bench 5417521
+* 2017-10-01 arm Simplify away non-normal moves in SEE
+  * SF 2017-08-30, bench 5713905
+* 2017-10-01 arm Count all weak squares in the king ring with a single popcount
+  * SF 2017-08-26, bench 5965302
+* 2017-10-01 arm Use moveCount history for reduction
+  * SF 2017-08-26, bench 5747429
+* 2017-10-01 tidy up book
+* 2017-10-01 tidy
+* 2017-10-01 x86 Decrease reduction for exact PV nodes
+  * SF 2017-09-30, bench 5742466
+* 2017-10-01 x86 Tweak statScore condition
+  * SF 2017-09-22, bench 5037819
+* 2017-10-01 x86 Score unopposed weak pawns only if majors
+  * SF 2017-09-12, bench 6259498
+* 2017-10-01 x86 Extend ShelterWeakness array by dimension isKingFile
+  * SF 2017-09-09, bench 5322108
+* 2017-10-01 x86 Streamline reduction based on movecount
+  * SF 2017-09-05, bench 6351176
+* 2017-10-01 x86 Adjust moveCount history only at LMR
+  * SF 2017-08-31, bench 5417521
+* 2017-10-01 x86 Simplify away non-normal moves in SEE
+  * SF 2017-08-30, bench 5713905
+* 2017-10-01 x86 Count all weak squares in the king ring with a single popcount
+  * SF 2017-08-26, bench 5965302
+* 2017-10-01 x86 Use moveCount history for reduction
+  * SF 2017-08-26, bench 5747429
+* 2017-09-30 extra for ponder
+* 2017-09-30 arm Wide bench coverage
+* 2017-09-30 x86 Wide bench coverage
+  * SF 2017-08-19, bench 5479946
+* 2017-09-29 logger for x86
+* 2017-09-28 logger for arm
+* 2017-09-28 final fix for elfexe.inc
+* 2017-09-24 enable loading headers in elfexe format for arm
+* 2017-09-19 elf object and dynalink exe format nominally work
+* 2017-09-15 weakness for arm
+* 2017-09-08 formatting
+* 2017-09-06 USE_MATEFINDER and USE_VARIETY work
+* 2017-09-04 check aarch64 assembly against gas
+* 2017-09-04 update fasmg.exe to hwx32
+* 2017-09-04 get armfish working
+* 2017-09-04 update to fasmg.exe hwx32
+* 2017-09-04 arm instruct set done
+* 2017-09-04 almost done
+* 2017-09-02 up to p done
+* 2017-09-02 instructions up to e
+* 2017-08-29 more instructions
+* 2017-08-29 blah
+* 2017-08-28 bigger mess
+* 2017-08-28 more instructions
+* 2017-08-27 armfish assembles
+* 2017-08-27 arm evaluate assembles
+* 2017-08-26 add arm tb
+* 2017-08-26 more instructions
+* 2017-08-26 add vector loads and stores
+* 2017-08-26 arm update
+* 2017-08-26 more instructions
+* 2017-08-25 more arm instructions
+* 2017-08-24 get mac working
+* 2017-08-22 arm: add instruction
+* 2017-08-20 add mac version
+* 2017-08-19 windows version assembles
+* 2017-08-18 hello world works
+* 2017-08-17 first arm commit
+* 2017-08-16 add make file for linux popcnt
+* 2017-08-16 update fasmg to 2017-08-16
+* 2017-08-16 Add files via upload
+* 2017-08-16 asmFishL_popcnt binary matches modulo fasmg bugs
+* 2017-08-16 Create ReadMe.txt
+* 2017-08-16 Initial commit
+===========================================================================================================
+At the middle of August 2017, asmFish and armFish underwent an extensive rewriting to make them a single base code for assembly with fasmg assembler (instead of fasm assembler). fasmg assembler makes the program portable to the major operating systems: Windows, Linux, Mac OS, and the OS for ARM architecture (Android, ...). Because this rewrite was made anew and discontinued the history of master branch (for fasm assembler), the code was put in a separate branch, named 'fasmg' (URL: https://github.com/lantonov/asmFish/tree/fasmg). All further changes are supposed to be on this new fasmg branch which eventually will become a new master branch. fasmg has two major subfolders: 'x86' for asmFish and 'arm' for armFish. 
+============================================================================================================ 
  * 2017-08-25 some warning messages on linux (asm & arm)
  * 2017-08-25 fix printing of node numbers (asm)
  * 2017-08-19 fix file size (mac)
