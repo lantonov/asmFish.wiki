@@ -96,9 +96,9 @@
 * 2017-08-16 asmFishL_popcnt binary matches modulo fasmg bugs
 * 2017-08-16 Create ReadMe.txt
 * 2017-08-16 Initial commit
-===========================================================================================================
-At the middle of August 2017, asmFish and armFish underwent an extensive rewriting to make them a single base code for assembly with fasmg assembler (instead of fasm assembler). fasmg assembler makes the program portable to the major operating systems: Windows, Linux, Mac OS, and the OS for ARM architecture (Android, ...). Because this rewrite was made anew and discontinued the history of master branch (for fasm assembler), the code was put in a separate branch, named 'fasmg' (URL: https://github.com/lantonov/asmFish/tree/fasmg). All further changes are supposed to be on this new fasmg branch which eventually will become a new master branch. fasmg has two major subfolders: 'x86' for asmFish and 'arm' for armFish. 
-============================================================================================================ 
+
+In the middle of August 2017, asmFish and armFish underwent an extensive rewriting to make them a single base code for assembly with fasmg assembler (instead of fasm assembler). fasmg assembler makes the program portable to the major operating systems: Windows, Linux, Mac OS, and the OS for ARM architecture (Android, ...). Because this rewrite was made anew and discontinued the history of master branch (for fasm assembler), the code was put in a separate branch, named 'fasmg' (URL: https://github.com/lantonov/asmFish/tree/fasmg). All further changes are supposed to be on this new fasmg branch which eventually will become a new master branch. fasmg has two major subfolders: 'x86' for asmFish and 'arm' for armFish. 
+ 
  * 2017-08-25 some warning messages on linux (asm & arm)
  * 2017-08-25 fix printing of node numbers (asm)
  * 2017-08-19 fix file size (mac)
