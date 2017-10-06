@@ -1,3 +1,4 @@
+* 2017-10-06 update readme and fix newlines in windows
 * 2017-10-05 switch PEDANTIC off in Matefinder
 * 2017-10-04 include Matefinder option in make.bat
 * 2017-10-04 update fasmg and fasmg.exe to the version of 2017-10-04 (hxhsr)
