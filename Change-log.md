@@ -1,3 +1,9 @@
+* 2017-10-19 x86: add timing column to bench
+* 2017-10-19 x86: finalize USE_VARIETY
+* 2017-10-18 x86: better USE_VARIETY
+* 2017-10-08 x86: fix lerp used in weakness 
+* 2017-10-08 remove dependence on include environment variable (asm & arm)
+* 2017-10-07 x86: filter out repetitions from book and set USE_BOOK to default
 * 2017-10-06 update readme and fix newlines in windows
 * 2017-10-05 switch PEDANTIC off in Matefinder
 * 2017-10-04 include Matefinder option in make.bat
