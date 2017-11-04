@@ -1,3 +1,14 @@
+* 2017-11-04 Replace easyMove with simple scheme
+  * SF 2017-11-03, bench 5234652
+* 2017-11-04 Extra thinking before accepting draw PVs
+  * SF 2017-10-28, bench 5234652
+* 2017-11-04 Fix premature using of all available time in x/y TC
+  * SF 2017-10-22, bench 5234652
+* 2017-11-04 Don't filter root moves if MultiPV mode is enabled
+  * SF 2017-10-22, bench 5234652
+* 2017-11-04 Simplify bonus for bishop on long diagonal
+  * SF 2017-10-11, bench 5234652
+* 2017-11-04 fix bug in mate display (asm & arm)
 * 2017-10-19 x86: add timing column to bench
 * 2017-10-19 x86: finalize USE_VARIETY
 * 2017-10-18 x86: better USE_VARIETY
