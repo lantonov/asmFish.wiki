@@ -1,3 +1,5 @@
+* 2017-11-07 Handle BxN trade as good capture when history score is good (asm & arm)
+  * SF 2017-11-06, bench 5482249
 * 2017-11-06 arm: Introduce capture history table for capture move sorting
   * SF 2017-11-03, bench 5536775
 * 2017-11-06 x86: Introduce capture history table for capture move sorting
