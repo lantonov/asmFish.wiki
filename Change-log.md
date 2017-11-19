@@ -1,3 +1,5 @@
+* 2017-11-18 Always do MaxCardinality checks (asm)
+  * SF 2017-11-08 bench: 5015773
 * 2017-11-18 Simplify Null Move Search condition (asm)
   * SF 2017-11-08 bench: 5015773
 * 2017-11-06 Handle BxN trade as good capture when history score is good (asm & arm)
