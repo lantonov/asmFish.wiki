@@ -1,3 +1,4 @@
+* 2018-01-10 Fix issue with VERBOSE=1 (asm & arm)
 * 2017-11-19 Always do MaxCardinality checks (asm)
   * SF 2017-11-08 bench: 5015773
 * 2017-11-18 Simplify Null Move Search condition (asm)
