@@ -1,3 +1,5 @@
+* 2018-02-02 Set USE_VARIETY 0
+* 2018-02-02 Supports .bin books up to 1 TB in file size (jdehorty)
 * 2018-01-10 Fix issue with VERBOSE=1 (asm & arm)
 * 2017-11-19 Always do MaxCardinality checks (asm)
   * SF 2017-11-08 bench: 5015773
