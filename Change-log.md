@@ -1,3 +1,17 @@
+* 2018-02-11 Attack threats (asm & arm @tthsqe12)
+  * SF 2017-12-03, bench 5051254
+* 2018-02-11 Simplify away the PawnSet[] imbalance array (#1308) (asm & arm @tthsqe12)
+  * SF 2017-11-18, bench 5340212
+* 2018-02-12 add code conventions
+* 2018-02-12 use fewer andn's as in syzygy1's patch and add checker.py (asm @tthsqe12)
+* 2018-02-12 aggregate update from asm repo to Simplify some kingring penalties expressions (asm & arm @tthsqe12)
+* 2018-02-11 Simplify away the PawnSet[] imbalance array (#1308) (asm @syzygy1)
+  * SF 2017-11-18, bench 5340212
+* 2018-02-11 Simplify some kingring penalty expressions (asm @syzygy1)
+  * SF 2017-11-11, bench 5109559
+* 2018-02-11 Move back the comment (asm @syzygy1)
+* 2018-02-11 Capture Stat Simplification- Bench: 5363761 (asm @syzygy1)
+  * SF 2017-11-10, bench 5363761
 * 2018-02-03 Revert "Supports .bin books up to 1 TB in file size (jdehorty)"
 * 2018-02-02 Set USE_VARIETY 0
 * 2018-02-02 Supports .bin books up to 1 TB in file size (jdehorty)
