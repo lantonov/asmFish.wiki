@@ -1,3 +1,5 @@
+* 2018-02-15 Restore old time management (asm; courtesy of Justin de Horty)
+  * SF 2018-01-13, no functional change
 * 2018-02-11 Attack threats (asm & arm @tthsqe12)
   * SF 2017-12-03, bench 5051254
 * 2018-02-11 Simplify away the PawnSet[] imbalance array (#1308) (asm & arm @tthsqe12)
