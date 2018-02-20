@@ -1,3 +1,4 @@
+* 2018-02-20 Bug fix for issue #113 (MinThinkTime) (asm)
 * 2018-02-19 Pawn endgames directly skip early pruning (asm; courtesy of Justin de Horty)
   * SF 2017-12-04, bench 5466219
 * 2018-02-15 Restore old time management (asm; courtesy of Justin de Horty)
