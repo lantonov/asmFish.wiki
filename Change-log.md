@@ -1,3 +1,5 @@
+* 2018-02-19 Pawn endgames directly skip early pruning (asm; courtesy of Justin de Horty)
+  * SF 2017-12-04, bench 5466219
 * 2018-02-15 Restore old time management (asm; courtesy of Justin de Horty)
   * SF 2018-01-13, no functional change
 * 2018-02-11 Attack threats (asm & arm @tthsqe12)
