@@ -1,3 +1,4 @@
+* 2018-02-22 Bug fix for issue #117 (SlowMover) (asm)
 * 2018-02-20 Bug fix for issue #113 (MinThinkTime) (asm)
 * 2018-02-19 Pawn endgames directly skip early pruning (asm; courtesy of Justin de Horty)
   * SF 2017-12-04, bench 5466219
