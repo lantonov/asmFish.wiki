@@ -1,3 +1,5 @@
+* 2018-03-01 A better contempt implementation [bugfix] (asm)
+  * SF 2017-12-05, bench 5466219
 * 2018-02-22 Bug fix for issue #117 (SlowMover) (asm)
 * 2018-02-20 Bug fix for issue #113 (MinThinkTime) (asm)
 * 2018-02-19 Pawn endgames directly skip early pruning (asm; courtesy of Justin de Horty)
