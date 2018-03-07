@@ -1,3 +1,5 @@
+* 2018-03-07 Don't consider defending queen as a check blocker (asm)
+  * SF 2017-12-06, bench 5767699
 * 2018-03-01 A better contempt implementation [bugfix] (asm)
   * SF 2017-12-05, bench 5466219
 * 2018-02-22 Bug fix for issue #117 (SlowMover) (asm)
