@@ -1,3 +1,8 @@
+* 2018-03-13 Makefile improvements and executable sorting 
+* 2018-03-13 Simplify other checks #1337 (asm)
+  * SF 2017-12-17, bench 5000136
+* 2018-03-12 Simplify other checks #1334 (asm)
+  * SF 2017-12-11, bench 5149133
 * 2018-03-07 Don't consider defending queen as a check blocker (asm)
   * SF 2017-12-06, bench 5767699
 * 2018-03-01 A better contempt implementation [bugfix] (asm)
