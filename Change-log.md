@@ -1,3 +1,4 @@
+* 2018-03-16 Matefinder bugfix
 * 2018-03-13 Makefile improvements and executable sorting 
 * 2018-03-13 Simplify other checks #1337 (asm)
   * SF 2017-12-17, bench 5000136
