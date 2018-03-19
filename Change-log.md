@@ -1,3 +1,6 @@
+* 2018-03-19 Clean a bit after the patch Remove QueenMinorsImbalance array #138
+* 2018-03-19 Remove QueenMinorsImbalance array (asm)
+  * SF 2017-12-17, bench 5176807
 * 2018-03-18 Make staticEval independent of the search path (asm)
   * SF 2017-12-17, bench 5208264
 * 2018-03-16 Matefinder bugfix
