@@ -1,3 +1,10 @@
+* 2018-03-24 MacOS executables [bugfix]
+  * A closer look at the MacOS executables revealed that they have been unusable since the switch to from fasm to fasmg in 
+    August, 2017. This patch prevents asmFishX from crashing during execution and restores its bench to be even with the 
+    latest [x86] Linux and Windows executables.
+    Bench: 5176807
+* 2018-03-23 Pawn endgames directly skip early pruning (arm)
+  * SF 2017-12-04, bench 5466219
 * 2018-03-19 Clean a bit after the patch Remove QueenMinorsImbalance array #138
 * 2018-03-19 Remove QueenMinorsImbalance array (asm)
   * SF 2017-12-17, bench 5176807
