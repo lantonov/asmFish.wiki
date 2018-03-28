@@ -1,3 +1,5 @@
+* 2018-03-28 Don't consider defending queen as a check blocker (arm)
+  * SF 2017-12-06, bench 5767699
 * 2018-03-24 MacOS executables [bugfix]
   * A closer look at the MacOS executables revealed that they have been unusable since the switch to from fasm to fasmg in 
     August, 2017. This patch prevents asmFishX from crashing during execution and restores its bench to be even with the 
