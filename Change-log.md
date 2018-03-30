@@ -1,3 +1,5 @@
+* 2018-03-30 Simplify other checks #1334 (arm)
+  * SF 2017-12-11, bench 5149133
 * 2018-03-28 Don't consider defending queen as a check blocker (arm)
   * SF 2017-12-06, bench 5767699
 * 2018-03-24 MacOS executables [bugfix]
