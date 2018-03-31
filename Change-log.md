@@ -1,3 +1,9 @@
+* 2018-03-31 Remove QueenMinorsImbalance array (arm)
+  * SF 2017-12-17, bench 5176807
+* 2018-03-31 Make staticEval independent of the search path (arm)
+  * SF 2017-12-17, bench 5208264
+* 2018-03-31 Simplify other checks #1337 (arm)
+  * SF 2017-12-17, bench 5000136
 * 2018-03-30 Simplify other checks #1334 (arm)
   * SF 2017-12-11, bench 5149133
 * 2018-03-28 Don't consider defending queen as a check blocker (arm)
