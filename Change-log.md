@@ -1,3 +1,13 @@
+* 2018-04-02 Remove ThreatByHangingPawn Bonus bench 4919682
+  * SF 2018-01-04, bench 4919682
+* 2018-04-02 update to Include x-ray attacks through all queens independently of the color, bench 5544445
+  * SF 2017-12-26, bench 5544445
+* 2018-04-02 Allow for general transposition table sizes bench 5332275
+  * SF 2017-12-18, bench 5346341
+* 2018-04-02 update to Enhanced verify search bench 5824883
+  * SF 2017-12-18, bench 5776193 (given) 5824883 (real)
+* 2018-04-02 Let ss->ply denote the number of plies from the root to the current node
+  * SF 2017-09-17, non-functional (no bench change)
 * 2018-03-31 Remove QueenMinorsImbalance array (arm)
   * SF 2017-12-17, bench 5176807
 * 2018-03-31 Make staticEval independent of the search path (arm)
