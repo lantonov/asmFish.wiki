@@ -1,3 +1,13 @@
+* 2018-04-08 Contempt 20. bench 5783344
+  * SF 2018-01-23, bench 5783344
+* 2018-04-07 Make razor margin depth independent. bench 5098576
+  * SF 2018-01-23, bench 5098576
+* 2018-04-07 Simplify verification search. bench 4971497
+  * SF 2018-01-13, bench 4971497
+* 2018-04-07 Revert to old time management (arm)
+  * SF 2018-01-13, bench 5365777
+* 2018-04-07 Use mobility in kingsafety. bench 5365777
+  * SF 2018-01-13, bench 5365777
 * 2018-04-02 Remove ThreatByHangingPawn Bonus bench 4919682
   * SF 2018-01-04, bench 4919682
 * 2018-04-02 update to Include x-ray attacks through all queens independently of the color, bench 5544445
