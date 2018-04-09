@@ -1,3 +1,33 @@
+* 2018-04-08 Tweak time management
+  * SF 2018-02-28, bench 5643520
+* 2018-04-08 Stat score initialization: grandchildren. bench 5643520
+  * SF 2018-02-27, bench 5643520
+* 2018-04-08 No Tempo for draw scores given by heuristic functions. bench 4924749
+  * SF 2018-02-27, bench 4924749
+* 2018-04-08 Shallow search to verify probcut. bench 5882274
+  * SF 2018-02-26, bench 5882274
+* 2018-04-08 Count passed pawns in asymmetry measure. bench 5302866
+  * SF 2018-02-26, bench 5302866
+* 2018-04-08 Simplification: do razoring only for depth 1. bench 5227124
+  * SF 2018-02-24, bench 5227124
+* 2018-04-08 Lower razor depth to < 3 and adjust margin. bench 5475941
+  * SF 2018-02-23, bench 5475941
+* 2018-04-08 Simplify trapped rook. bench 5006365
+  * SF 2018-02-15, bench 5006365
+* 2018-04-08 Introduce dynamic contempt. bench 5207156
+  * SF 2018-02-09, bench 5207156
+* 2018-04-08 Retire Extra thinking before accepting draw PVs
+  * SF 2018-02-09, bench 4983414
+* 2018-04-08 A combo of 3 successful tuning patches. bench 4983414
+  * SF 2018-02-08, bench 4983414
+* 2018-04-08 Obey skipQuiets strictly in MovePicker. bench 4954595
+  * SF 2018-02-08, bench 4954595
+* 2018-04-08 Don’t score and sort all captures in RECAPTURES stage. bench 5023593
+  * SF 2018-02-05, bench 5023593
+* 2018-04-08 Retire lever. bench 5023629
+  * SF 2018-01-28, bench 5023629
+* 2018-04-08 Limit the king distance factor when evaluating passed pawns. bench 5059457
+  * SF 2018-01-28, bench 5059457
 * 2018-04-08 Contempt 20. bench 5783344
   * SF 2018-01-23, bench 5783344
 * 2018-04-07 Make razor margin depth independent. bench 5098576
