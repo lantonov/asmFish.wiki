@@ -1,3 +1,6 @@
+* 2018-04-26 Fix for Large Pages (asm). bench 5643520
+* 2018-04-24 Update flat assembler g to version i4pue. bench 5643520
+* 2018-04-12 Pad EvalInfo to 16-byte boundary (arm). bench 5643520
 * 2018-04-08 Tweak time management
   * SF 2018-02-28, bench 5643520
 * 2018-04-08 Stat score initialization: grandchildren. bench 5643520
