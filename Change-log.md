@@ -1,6 +1,13 @@
+* 2018-05-11 Do move-count pruning in probcut (asm & arm) bench 6361568
+  * SF 2018-03-03, bench 6361568
+* 2018-05-11 Reintroduce depth 2 razoring (asm & arm) bench 5765806
+  * SF 2018-02-28, bench 5765806 
 * 2018-04-26 Fix for Large Pages (asm). bench 5643520
+  * Reload rcx register prior to calling OS_VirtualAlloc. This patch should prevent the rcx register from getting 
+    clobbered and therefore restore the functionality of LP in asmFish. See discussion at issue #160 for more details.
 * 2018-04-24 Update flat assembler g to version i4pue. bench 5643520
 * 2018-04-12 Pad EvalInfo to 16-byte boundary (arm). bench 5643520
+  * This patch should restore the functionality of armFish on mobile devices
 * 2018-04-10 More robust interaction of singular search and iid (asm & arm). bench 5643520
   * SF 2018-02-25, bench not changed
 * 2018-04-10 fix promotions in Allow for general transposition table sizes (asm & arm). bench 5643520
