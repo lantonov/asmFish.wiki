@@ -1,3 +1,135 @@
+* 2018-06-28 Penalty for bad bishop with blocked central files (asm & arm) bench 5364190
+   * SF 2018-05-01, bench 5364190
+* 2018-06-28 AppVeyor Improvements
+    * No functional change.
+* 2018-06-27 Always scale using pawn contribution (asm & arm) bench 5254862
+    * SF 2018-04-29, bench 5254862
+* 2018-06-27 Simplifiy IID condition (asm & arm) bench 4966970
+    * SF 2018-04-26, bench 4966970
+* 2018-06-27 No Queen in the Mobility Area (asm & arm) bench 4650572
+    * SF 2018-04-23, bench 4650572
+* 2018-06-26 Simplify the ShelterStrength[] array (asm & arm) bench 4703935
+    * SF 2018-04-23, bench 4703935
+* 2018-06-26 Include AppVeyor CI
+    * Continuous integration for asmFish to help streamline development. No functional change.
+* 2018-06-25:  20 ARM only patches:
+    * Alternative formula for dynamic contempt bench 5549801
+    * Remove template W param bench 5172244
+    * Simplify condition in space definition bench 4812078
+    * Reset negative statScore on fail high bench 5170165
+    * Introduce Overload bench 5226595
+    * Remove the Queen from the mobility area of minor pieces bench 5391798
+    * Refine SEE threshold for capture pruning bench 5517584
+    * Candidate Passed Pawn bench 5225030
+    * Change reduction/improving interaction bench 5349187
+    * Tweak queen values for midgame and endgame bench 5680783
+    * Simplification: remove pawn shelter/storm masks bench 6131373
+    * IID margin reduced to 128 bench 5682068
+    * Make kingRing always 8 squares bench 5259253
+    * Simplify condition for ProbCut move count pruning bench 5744763
+    * Tweak probcut margin with 'improving' flag bench 5328259
+    * Use quiescence search for Probcut bench 5404565
+    * Adjust initiative in pure pawn endgames bench 5543186
+    * Connectivity Score S(3,1) is stronger than S(2,2) bench 5975276
+    * Implement an old Russian proverb bench 5870285
+    * Two steps slider threats on queen bench 5473248
+* 2018-06-21 Alternative formula for dynamic contempt (asm) bench 5549801
+    * SF 2018-04-23, bench 5549801
+* 2018-06-21 Remove template W param (asm) bench 5120532
+    * SF 2018-04-23, bench 5120532
+* 2018-06-16 Simplify condition in space definition (asm) bench 5351765
+    * SF 2018-04-10, bench 5351765
+* 2018-06-16 Reset negative statScore on fail high (asm) bench 5170165
+    * SF 2018-04-07, bench 5170165
+* 2018-06-16 Update flat assembler g to version i5y0r
+    * This is the latest release of fasmg from May 06, 2018. Program assembly supported for various architectures including x86, x64, 8052, AVR, and Java Virtual Machine.
+
+https://flatassembler.net/download.php
+
+No functional change.
+* 2018-06-12 Introduce Overload (asm) bench 5248871
+   * SF 2018-04-07, bench 5248871
+* 2018-06-12 Remove the Queen from the mobility area of minor pieces (asm) bench 4989125
+   * SF 2018-04-04, bench 4989125
+* 2018-06-12 Refine SEE threshold for capture pruning (asm) bench 6036915
+   * SF 2018-04-01, bench 6036915
+* 2018-06-12 Candidate Passed Pawn (asm) bench 5568461
+   * SF 2018-03-29, bench 5568461
+* 2018-06-11 Change reduction/improving interaction (asm) bench 5326261
+   * SF 2018-03-28, bench 5326261
+* 2018-06-10 Tweak queen values for midgame and endgame (asm) bench 5460229
+   * SF 2018-03-27, bench 5460229
+* 2018-06-10 Simplification: remove pawn shelter/storm masks (asm) 5980822
+   * This commit also includes [this](https://github.com/official-stockfish/Stockfish/commit/73e8daa150173efd393a6b1987a4ca320664a397) related simplification.
+
+The bench of asmFish is now realigned with the corresponding SF commit.
+
+SF 2018-03-27, bench 5980822
+* 2018-06-10 Make kingRing always 8 squares (asm) bench 5934104
+   * 5934103 is the official bench, but 5934104 is correct since [this patch](https://github.com/official-stockfish/Stockfish/commit/59d1037) was skipped in asmFish. See discussion at [lantonov#165](https://github.com/lantonov/asmFish/issues/165) for more details.
+
+SF 2018-03-26, bench 5934103
+* 2018-06-07 IID margin reduced to 128 (asm) bench 5851103
+   * 5851102 is the official bench, but 5851102 is correct since [this patch](https://github.com/official-stockfish/Stockfish/commit/59d1037) was skipped in asmFish. See discussion at [lantonov#165](https://github.com/lantonov/asmFish/issues/165) for more details.
+
+SF 2018-03-23, bench 5851102
+* 2018-06-07 Simplify condition for ProbCut move count pruning (asm) bench 5741805
+   * 5741807 is the official bench, but 5741805 is correct since [this patch](https://github.com/official-stockfish/Stockfish/commit/59d1037) was skipped in asmFish. See discussion at [lantonov#165](https://github.com/lantonov/asmFish/issues/165) for more details.
+
+SF 2018-03-14, bench 5741807
+* 2018-06-07 Tweak probcut margin with 'improving' flag (asm) bench 5328259
+   * 5328254 is the official bench but 5328259 is correct since [this patch](https://github.com/official-stockfish/Stockfish/commit/59d1037) was skipped in asmFish. See discussion at [lantonov#165](https://github.com/lantonov/asmFish/issues/165) for more details.
+
+SF 2018-03-14, bench 5328254
+* 2018-06-07 Use quiescence search for Probcut (asm) bench 5404565
+   * 5404567 is the official bench but 5404565 is correct since [this patch](https://github.com/official-stockfish/Stockfish/commit/59d1037) was skipped in asmFish. See discussion at [lantonov#165](https://github.com/lantonov/asmFish/issues/165) for more details.
+
+SF 2018-03-13, bench 5404567
+* 2018-06-05 Adjust initiative in pure pawn endgames (asm) bench 5750115
+   * 5750110 is the official bench but 5750115 is correct since [this patch](https://github.com/official-stockfish/Stockfish/commit/59d1037) was skipped in asmFish. See discussion at [lantonov#165](https://github.com/lantonov/asmFish/issues/165) for more details.
+
+SF 2018-03-12, bench 5750110
+* 2018-06-05 Connectivity Score S(3,1) is stronger than S(2,2) (asm) bench 5601231
+   * 5601228 is the official bench but 5601231 is correct since [this patch](https://github.com/official-stockfish/Stockfish/commit/59d1037) was skipped in asmFish. See discussion at [lantonov#165](https://github.com/lantonov/asmFish/issues/165) for more details.
+
+SF 2018-03-12, bench 5601228
+* 2018-06-05 Implement an old Russian proverb (asm) bench 5318574
+   * 5318575 is the official bench but 5318574 is correct since [this patch](https://github.com/official-stockfish/Stockfish/commit/59d1037) was skipped in asmFish. See discussion at [lantonov#165](https://github.com/lantonov/asmFish/issues/165) for more details.
+
+SF 2018-03-10, bench 5318575
+* 2018-06-05 Two steps slider threats on queen (asm) bench 5788688
+   * 5788691 is the official bench but 5788688 is correct since [this patch](https://github.com/official-stockfish/Stockfish/commit/59d1037) was skipped in asmFish. See discussion at [lantonov#165](https://github.com/lantonov/asmFish/issues/165) for more details.
+
+SF 2018-03-09, bench 5788691
+* 2018-06-02 Simplification: use Arctan for the optimism S-curve (asm) bench 5544908
+   * armFish development on pause. See issue [#175](https://github.com/lantonov/asmFish/issues/175).
+
+SF 2018-03-07, bench 5544908
+* 2018-06-01 Use evaluation trend to adjust futility margin (asm & arm) bench 5779242
+   * Also includes...
+
+1.  [This](https://github.com/official-stockfish/stockfish/commit/2c5dfb3) related speed-boosting patch
+2.  Makefile enhancements
+3.  Minor macro corrections for BMI2 processors
+
+SF 2018-03-07, bench 5779242
+* 2018-06-01 Knight threats on Queen (arm) bench 6051247
+   * SF 2018-03-07, bench 6051247
+* 2018-05-29 Knight threats on Queen (asm) bench 6051247
+   * This commit also contains a (tentative) bugfix that should restore the full functionality of asmFish_base executables. Performance of other executables should be unaffected. Track this issue here: [#173](https://github.com/lantonov/asmFish/issues/173).
+
+SF 2018-03-07, bench 6051247
+* 2018-05-28 Using a S-curve for the optimism measure (arm) bench 5934644
+   * SF 2018-04-04, bench 5934644
+* 2018-05-27 Using a S-curve for the optimism measure (asm) bench 5934644
+   * SF 2018-04-04, bench 5934644
+* 2018-05-26 Executables and code cleanup
+   * No functional change.
+* 2018-05-26 No extra for QS recaptures (arm) bench 6361582
+   * SF 2018-02-27, bench 6361582 
+* 2018-05-25 No extra for QS recaptures (asm) bench 6361582
+   * SF 2018-02-27, bench 6361582
+
 * 2018-05-11 Do move-count pruning in probcut (asm & arm) bench 6361568
   * SF 2018-03-03, bench 6361568
 * 2018-05-11 Reintroduce depth 2 razoring (asm & arm) bench 5765806
